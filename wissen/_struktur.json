@@ -27,7 +27,7 @@
     {
       "id": "technik-informatik",
       "titel": "Technik & Informatik",
-      "beschreibung": "Wie Rechner, Netze, Maschinen und Energie systeme gebaut werden und was sie leisten.",
+      "beschreibung": "Wie Rechner, Netze, Maschinen und Energiesysteme gebaut werden und was sie leisten.",
       "unterbereiche": [
         { "id": "informatik", "titel": "Informatik" },
         { "id": "ki", "titel": "Künstliche Intelligenz" },
