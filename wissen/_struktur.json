@@ -1,0 +1,138 @@
+{
+  "titel": "Wissenssammlung",
+  "stand": "2026-12-14",
+  "bereiche": [
+    {
+      "id": "naturwissenschaften",
+      "titel": "Naturwissenschaften",
+      "beschreibung": "Physik, Chemie, Biologie und Astronomie: Wie die materielle Welt aufgebaut ist und funktioniert.",
+      "unterbereiche": [
+        { "id": "physik", "titel": "Physik" },
+        { "id": "chemie", "titel": "Chemie" },
+        { "id": "biologie", "titel": "Biologie" },
+        { "id": "astronomie", "titel": "Astronomie" }
+      ]
+    },
+    {
+      "id": "mathematik",
+      "titel": "Mathematik",
+      "beschreibung": "Formale Strukturen, Beweise und Modelle, auf denen viele andere Disziplinen aufbauen.",
+      "unterbereiche": [
+        { "id": "zahlentheorie", "titel": "Zahlentheorie" },
+        { "id": "geometrie", "titel": "Geometrie" },
+        { "id": "analysis", "titel": "Analysis" },
+        { "id": "statistik", "titel": "Stochastik und Statistik" }
+      ]
+    },
+    {
+      "id": "technik-informatik",
+      "titel": "Technik & Informatik",
+      "beschreibung": "Wie Rechner, Netze, Maschinen und Energie systeme gebaut werden und was sie leisten.",
+      "unterbereiche": [
+        { "id": "informatik", "titel": "Informatik" },
+        { "id": "ki", "titel": "Künstliche Intelligenz" },
+        { "id": "energie-werkstoffe", "titel": "Energie & Werkstoffe" },
+        { "id": "verkehr-infrastruktur", "titel": "Verkehr & Infrastruktur" }
+      ]
+    },
+    {
+      "id": "erde-umwelt",
+      "titel": "Erde & Umwelt",
+      "beschreibung": "Klima, Geologie, Ökosysteme und der Umgang mit natürlichen Ressourcen.",
+      "unterbereiche": [
+        { "id": "klima", "titel": "Klima" },
+        { "id": "geologie", "titel": "Geologie" },
+        { "id": "oekologie", "titel": "Ökologie" },
+        { "id": "ressourcen", "titel": "Wasser & Ressourcen" }
+      ]
+    },
+    {
+      "id": "medizin-gesundheit",
+      "titel": "Medizin & Gesundheit",
+      "beschreibung": "Körperliche und seelische Gesundheit, Krankheiten, Diagnostik und Vorbeugung.",
+      "unterbereiche": [
+        { "id": "medizin-grundlagen", "titel": "Grundlagen" },
+        { "id": "krankheiten", "titel": "Krankheiten" },
+        { "id": "praevention", "titel": "Prävention & öffentliche Gesundheit" },
+        { "id": "psychische-gesundheit", "titel": "Psychische Gesundheit" }
+      ]
+    },
+    {
+      "id": "psychologie",
+      "titel": "Psychologie",
+      "beschreibung": "Erleben und Verhalten von Menschen: Wahrnehmung, Denken, Entwicklung, soziale Interaktion.",
+      "unterbereiche": [
+        { "id": "kognition", "titel": "Kognition & Wahrnehmung" },
+        { "id": "entwicklung", "titel": "Entwicklungspsychologie" },
+        { "id": "sozialpsychologie", "titel": "Sozialpsychologie" },
+        { "id": "klinische-psychologie", "titel": "Klinische Psychologie" }
+      ]
+    },
+    {
+      "id": "philosophie",
+      "titel": "Philosophie",
+      "beschreibung": "Grundfragen zu Wissen, Handeln, Sprache, Geist und gutem Zusammenleben.",
+      "unterbereiche": [
+        { "id": "erkenntnis-logik", "titel": "Erkenntnistheorie & Logik" },
+        { "id": "ethik", "titel": "Ethik" },
+        { "id": "metaphysik", "titel": "Metaphysik" },
+        { "id": "politische-philosophie", "titel": "Politische Philosophie" }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "titel": "Geschichte",
+      "beschreibung": "Wie Gesellschaften entstanden sind, sich verändert haben und was daraus überliefert ist.",
+      "unterbereiche": [
+        { "id": "antike", "titel": "Antike" },
+        { "id": "mittelalter", "titel": "Mittelalter" },
+        { "id": "neuzeit", "titel": "Frühe Neuzeit & Industrialisierung" },
+        { "id": "zeitgeschichte", "titel": "Zeitgeschichte" }
+      ]
+    },
+    {
+      "id": "gesellschaft-politik-wirtschaft",
+      "titel": "Gesellschaft, Politik & Wirtschaft",
+      "beschreibung": "Institutionen, Macht, Märkte, Geld und die Regeln des Zusammenlebens.",
+      "unterbereiche": [
+        { "id": "staat-recht", "titel": "Staat & Recht" },
+        { "id": "soziologie", "titel": "Soziologie" },
+        { "id": "internationale-beziehungen", "titel": "Internationale Beziehungen" },
+        { "id": "mikro-makro", "titel": "Mikro- & Makroökonomie" }
+      ]
+    },
+    {
+      "id": "sprache-literatur",
+      "titel": "Sprache & Literatur",
+      "beschreibung": "Wie Sprache funktioniert, wie sie erworben und wie mit ihr erzählt wird.",
+      "unterbereiche": [
+        { "id": "sprachwissenschaft", "titel": "Sprachwissenschaft" },
+        { "id": "sprachen", "titel": "Einzelsprachen" },
+        { "id": "literatur", "titel": "Literatur" },
+        { "id": "schreiben", "titel": "Schreiben & Rhetorik" }
+      ]
+    },
+    {
+      "id": "kunst-musik",
+      "titel": "Kunst & Musik",
+      "beschreibung": "Bildende Kunst, Musik, Film und Architektur als Formen des Ausdrucks.",
+      "unterbereiche": [
+        { "id": "bildende-kunst", "titel": "Bildende Kunst" },
+        { "id": "musik", "titel": "Musik" },
+        { "id": "film-medien", "titel": "Film & Medien" },
+        { "id": "architektur", "titel": "Architektur" }
+      ]
+    },
+    {
+      "id": "religionen-weltanschauungen",
+      "titel": "Religionen & Weltanschauungen",
+      "beschreibung": "Glaubens- und Deutungssysteme, ihre Geschichte, Texte und Praktiken.",
+      "unterbereiche": [
+        { "id": "abrahamitisch", "titel": "Abrahamitische Religionen" },
+        { "id": "asiatisch", "titel": "Asiatische Traditionen" },
+        { "id": "religionswissenschaft", "titel": "Religionswissenschaft" },
+        { "id": "säkular", "titel": "Säkulare Weltanschauungen" }
+      ]
+    }
+  ]
+}
