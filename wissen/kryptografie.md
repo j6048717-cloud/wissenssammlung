@@ -5,7 +5,7 @@ bereich: technik-informatik
 unterbereich: informatik
 tags: [informatik, sicherheit, verschlüsselung, schlüssel, signatur]
 status: gesichert
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-15
 kurzfassung: Kryptografie umfasst Verfahren, mit denen Informationen vor Mitlesen geschützt und ihre Herkunft oder Unverändertheit überprüfbar gemacht werden. Sie unterscheidet symmetrische Verfahren mit einem gemeinsamen Schlüssel und asymmetrische Verfahren mit Schlüsselpaaren. Sicherheit entsteht dabei nicht durch geheime Verfahren, sondern durch geheime Schlüssel und sorgfältige Umsetzung.
 verwandt: [primzahlen, entropie]
 quellen:
@@ -49,4 +49,4 @@ Kryptografie schützt nicht gegen schlechte Implementierung, gestohlene Schlüss
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14.
+Letzte Prüfung der Angaben: 2026-12-15. Beide BSI-Quellen am 2026-12-15 erneut aufgerufen; Aussagen unverändert gültig.

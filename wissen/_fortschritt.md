@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-15
 ---
 
 # Fortschritt
@@ -13,6 +13,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 ## Stand
 
 - Lauf 1 (2026-12-14): Struktur mit 12 Hauptbereichen, 44 Unterbereichen und 10 Artikeln angelegt. Repository ist öffentlich; Website gebaut und veröffentlicht; tägliche Automation eingerichtet.
+- Lauf 2 (2026-12-15): 5 neue Artikel (Antibiotikaresistenz, Depression, Bauhaus, Stummfilm, Fünf Säulen des Islam). Damit hat jeder der 12 Hauptbereiche mindestens einen Artikel. 15 Artikel insgesamt. Inflation und Kryptografie geprüft; bei Inflation fehlte eine Quelle für das 2-Prozent-Ziel der EZB, sie wurde ergänzt.
 
 ## Erledigt
 
@@ -26,16 +27,21 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Website veröffentlicht: https://www.perplexity.ai/computer/a/wissenssammlung-Mrhut05aTpKef41VWHmugA
 - [x] Quellcode der Website zusätzlich im Repository unter `website/`
 - [x] Tägliche Automation eingerichtet (5 neue Artikel, Links ergänzen, ältere Artikel prüfen, Fortschritt aktualisieren)
+- [x] Lauf 2: Medizin & Gesundheit (Antibiotikaresistenz, Depression), Kunst & Musik (Bauhaus, Stummfilm), Religionen & Weltanschauungen (Fünf Säulen des Islam) begonnen
+- [x] Lauf 2: Kryptografie geprüft, beide BSI-Quellen erreichbar, Aussagen unverändert
+- [x] Lauf 2: Inflation geprüft, Quelle für das EZB-Inflationsziel ergänzt
 
 ## Offen
 
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
-- [ ] Bereiche ohne Artikel füllen: Medizin & Gesundheit, Kunst & Musik, Religionen & Weltanschauungen
-- [ ] Artikelzahl pro Bereich ausbauen (aktuell 10 Artikel bei 44 Unterbereichen)
+- [ ] Unterbereiche ohne Artikel füllen (die meisten der 44 Unterbereiche sind noch leer)
+- [ ] Artikelzahl pro Bereich ausbauen (aktuell 15 Artikel bei 44 Unterbereichen)
+- [ ] Medizin & Gesundheit ausbauen: Grundlagen (z. B. Immunsystem) und Krankheiten fehlen noch
+- [ ] Kunst & Musik ausbauen: bildende Kunst und Musik haben noch keine Artikel
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, zuerst Medizin & Gesundheit, Kunst & Musik, Religionen & Weltanschauungen.
+1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Medizin & Gesundheit (Grundlagen, Krankheiten), Kunst & Musik (bildende Kunst, Musik) und Psychologie (Kognition).
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 
@@ -55,4 +61,4 @@ Die veröffentlichte Seite ist eine Kopie von `website/`; die Dateien im Ordner 
 
 ## Technischer Hinweis
 
-Die Website soll Inhalte zur Laufzeit lesen. Dafür muss das Repository öffentlich lesbar sein (Browser lädt die Markdown-Dateien direkt). Bei einem privaten Repository wäre ein anderer Weg nötig: Inhalte müssten beim Build eingebettet werden, dann wäre pro Lauf ein Neubau nötig.
+Die Website liest Inhalte zur Laufzeit. Dafür muss das Repository öffentlich lesbar sein (Browser lädt die Markdown-Dateien direkt). Bei einem privaten Repository wäre ein anderer Weg nötig: Inhalte müssten beim Build eingebettet werden, dann wäre pro Lauf ein Neubau nötig.

@@ -5,7 +5,7 @@ bereich: gesellschaft-politik-wirtschaft
 unterbereich: mikro-makro
 tags: [wirtschaft, geld, preise, geldpolitik, kaufkraft]
 status: gesichert
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-15
 kurzfassung: Inflation bezeichnet einen anhaltenden Anstieg des allgemeinen Preisniveaus, durch den Geld an Kaufkraft verliert. Gemessen wird sie meist über die Veränderung eines Warenkorbs, in der Eurozone über den Harmonisierten Verbraucherpreisindex. Die Europäische Zentralbank strebt mittelfristig eine Teuerungsrate von zwei Prozent an.
 verwandt: []
 quellen:
@@ -18,6 +18,9 @@ quellen:
   - titel: "Inflation und Inflationsrate – Definition und Übersicht"
     herausgeber: "Friedrich-Ebert-Stiftung, Wissen"
     url: "https://www.fes.de/wissen/inflation"
+  - titel: "Unser Preisstabilitätsziel und die Strategieüberprüfung"
+    herausgeber: "Europäische Zentralbank"
+    url: "https://www.ecb.europa.eu/mopo/strategy/strategy-review/html/price-stability-objective.de.html"
 ---
 
 ## Erklärung
@@ -52,7 +55,8 @@ Ein eigener Artikel zu Geldpolitik und Zentralbanken ist noch nicht angelegt.
 1. Europäische Zentralbank: Was ist Inflation? – https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.de.html
 2. Bundeszentrale für politische Bildung: Spicker Politik Nr. 26 – Inflation – https://www.bpb.de/system/files/dokument_pdf/220620_bpb_Spicker_26_Inflation_chronologisch_DINa4.pdf
 3. Friedrich-Ebert-Stiftung: Inflation und Inflationsrate – https://www.fes.de/wissen/inflation
+4. Europäische Zentralbank: Unser Preisstabilitätsziel und die Strategieüberprüfung – https://www.ecb.europa.eu/mopo/strategy/strategy-review/html/price-stability-objective.de.html
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14.
+Letzte Prüfung der Angaben: 2026-12-15. Ergänzt wurde eine Quelle für das Inflationsziel der Europäischen Zentralbank; die Quelle "Was ist Inflation?" beschreibt die Messung, nicht das Ziel.
