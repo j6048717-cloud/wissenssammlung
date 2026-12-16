@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-15
+zuletzt_geprueft: 2026-12-16
 ---
 
 # Fortschritt
@@ -14,6 +14,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 
 - Lauf 1 (2026-12-14): Struktur mit 12 Hauptbereichen, 44 Unterbereichen und 10 Artikeln angelegt. Repository ist öffentlich; Website gebaut und veröffentlicht; tägliche Automation eingerichtet.
 - Lauf 2 (2026-12-15): 5 neue Artikel (Antibiotikaresistenz, Depression, Bauhaus, Stummfilm, Fünf Säulen des Islam). Damit hat jeder der 12 Hauptbereiche mindestens einen Artikel. 15 Artikel insgesamt. Inflation und Kryptografie geprüft; bei Inflation fehlte eine Quelle für das 2-Prozent-Ziel der EZB, sie wurde ergänzt.
+- Lauf 3 (2026-12-16): 5 neue Artikel (Immunsystem, Diabetes mellitus, Buddhismus, Kubismus, Jazz). Erstmals Artikel in Medizin-Grundlagen, Krankheiten, asiatischer Religion, bildender Kunst und Musik. 20 Artikel insgesamt. Photosynthese und Primzahlen geprüft: alle sechs Quellen erreichbar, Aussagen gültig, keine Inhaltsänderung nötig, nur Prüfdatum aktualisiert.
 
 ## Erledigt
 
@@ -30,18 +31,25 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 2: Medizin & Gesundheit (Antibiotikaresistenz, Depression), Kunst & Musik (Bauhaus, Stummfilm), Religionen & Weltanschauungen (Fünf Säulen des Islam) begonnen
 - [x] Lauf 2: Kryptografie geprüft, beide BSI-Quellen erreichbar, Aussagen unverändert
 - [x] Lauf 2: Inflation geprüft, Quelle für das EZB-Inflationsziel ergänzt
+- [x] Lauf 3: Medizin & Gesundheit (Immunsystem, Diabetes mellitus), Religionen & Weltanschauungen (Buddhismus), Kunst & Musik (Kubismus, Jazz) ergänzt
+- [x] Lauf 3: Photosynthese und Primzahlen geprüft, Quellen erreichbar, Aussagen unverändert
 
 ## Offen
 
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Unterbereiche ohne Artikel füllen (die meisten der 44 Unterbereiche sind noch leer)
-- [ ] Artikelzahl pro Bereich ausbauen (aktuell 15 Artikel bei 44 Unterbereichen)
-- [ ] Medizin & Gesundheit ausbauen: Grundlagen (z. B. Immunsystem) und Krankheiten fehlen noch
-- [ ] Kunst & Musik ausbauen: bildende Kunst und Musik haben noch keine Artikel
+- [ ] Artikelzahl pro Bereich ausbauen (aktuell 20 Artikel bei 44 Unterbereichen)
+- [ ] Medizin & Gesundheit ausbauen: Prävention hat einen Artikel, Grundlagen und Krankheiten je einen; Psychische Gesundheit und Prävention vertiefen
+- [ ] Kunst & Musik ausbauen: Film/Medien und Architektur haben je einen Artikel, bildende Kunst und Musik je einen; weitere Kunstepochen und Musikgattungen fehlen
+- [ ] Psychologie: Kognition und Sozialpsychologie haben noch keine Artikel
+- [ ] Gesellschaft, Politik & Wirtschaft: Staat/Recht, Soziologie und Internationale Beziehungen sind noch leer
+- [ ] Geschichte: Mittelalter, Neuzeit und Zeitgeschichte sind noch leer
+- [ ] Sprache & Literatur: Sprachen, Literatur und Schreiben sind noch leer
+- [ ] Technik & Informatik: KI, Energie/Werkstoffe und Verkehr/Infrastruktur sind noch leer
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Medizin & Gesundheit (Grundlagen, Krankheiten), Kunst & Musik (bildende Kunst, Musik) und Psychologie (Kognition).
+1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Psychologie (Kognition, Sozialpsychologie), Geschichte (Mittelalter, Neuzeit) und Technik & Informatik (KI, Energie).
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 
