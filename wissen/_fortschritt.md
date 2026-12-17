@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-16
+zuletzt_geprueft: 2026-12-17
 ---
 
 # Fortschritt
@@ -12,9 +12,10 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 
 ## Stand
 
-- Lauf 1 (2026-12-14): Struktur mit 12 Hauptbereichen, 44 Unterbereichen und 10 Artikeln angelegt. Repository ist öffentlich; Website gebaut und veröffentlicht; tägliche Automation eingerichtet.
+- Lauf 1 (2026-12-14): Struktur mit 12 Hauptbereichen, 48 Unterbereichen und 10 Artikeln angelegt. Repository ist öffentlich; Website gebaut und veröffentlicht; tägliche Automation eingerichtet.
 - Lauf 2 (2026-12-15): 5 neue Artikel (Antibiotikaresistenz, Depression, Bauhaus, Stummfilm, Fünf Säulen des Islam). Damit hat jeder der 12 Hauptbereiche mindestens einen Artikel. 15 Artikel insgesamt. Inflation und Kryptografie geprüft; bei Inflation fehlte eine Quelle für das 2-Prozent-Ziel der EZB, sie wurde ergänzt.
 - Lauf 3 (2026-12-16): 5 neue Artikel (Immunsystem, Diabetes mellitus, Buddhismus, Kubismus, Jazz). Erstmals Artikel in Medizin-Grundlagen, Krankheiten, asiatischer Religion, bildender Kunst und Musik. 20 Artikel insgesamt. Photosynthese und Primzahlen geprüft: alle sechs Quellen erreichbar, Aussagen gültig, keine Inhaltsänderung nötig, nur Prüfdatum aktualisiert.
+- Lauf 4 (2026-12-17): 5 neue Artikel (Kognitive Dissonanz, Arbeitsgedächtnis, Hanse, Reformation, Neuronale Netze). Erstmals Artikel in Sozialpsychologie, Kognition, Mittelalter, Neuzeit und KI. 25 Artikel insgesamt. Entropie und Römische Republik geprüft: Quellen erreichbar, Aussagen bestehen; bei Entropie eine Formulierung zur Entropieabnahme in Teilsystemen präzisiert (Grund: die herangezogene Frankfurter FAQ beschreibt Teilsysteme eines abgeschlossenen Gesamtsystems, nicht offene Systeme), sonst nur Prüfdatum.
 
 ## Erledigt
 
@@ -33,23 +34,21 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 2: Inflation geprüft, Quelle für das EZB-Inflationsziel ergänzt
 - [x] Lauf 3: Medizin & Gesundheit (Immunsystem, Diabetes mellitus), Religionen & Weltanschauungen (Buddhismus), Kunst & Musik (Kubismus, Jazz) ergänzt
 - [x] Lauf 3: Photosynthese und Primzahlen geprüft, Quellen erreichbar, Aussagen unverändert
+- [x] Lauf 4: Psychologie (Kognitive Dissonanz, Arbeitsgedächtnis), Geschichte (Hanse, Reformation) und Technik & Informatik (Neuronale Netze) ergänzt
+- [x] Lauf 4: Entropie und Römische Republik geprüft; bei Entropie eine Aussage zur Entropieabnahme in Teilsystemen präzisiert, bei Römischer Republik keine Inhaltsänderung
 
 ## Offen
 
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
-- [ ] Unterbereiche ohne Artikel füllen (die meisten der 44 Unterbereiche sind noch leer)
-- [ ] Artikelzahl pro Bereich ausbauen (aktuell 20 Artikel bei 44 Unterbereichen)
-- [ ] Medizin & Gesundheit ausbauen: Prävention hat einen Artikel, Grundlagen und Krankheiten je einen; Psychische Gesundheit und Prävention vertiefen
-- [ ] Kunst & Musik ausbauen: Film/Medien und Architektur haben je einen Artikel, bildende Kunst und Musik je einen; weitere Kunstepochen und Musikgattungen fehlen
-- [ ] Psychologie: Kognition und Sozialpsychologie haben noch keine Artikel
-- [ ] Gesellschaft, Politik & Wirtschaft: Staat/Recht, Soziologie und Internationale Beziehungen sind noch leer
-- [ ] Geschichte: Mittelalter, Neuzeit und Zeitgeschichte sind noch leer
-- [ ] Sprache & Literatur: Sprachen, Literatur und Schreiben sind noch leer
-- [ ] Technik & Informatik: KI, Energie/Werkstoffe und Verkehr/Infrastruktur sind noch leer
+- [ ] Unterbereiche ohne Artikel füllen: 23 der 48 Unterbereiche sind noch leer
+- [ ] Artikelzahl ausbauen (aktuell 25 Artikel bei 48 Unterbereichen; die belegten Unterbereiche haben je einen Artikel)
+- [ ] Noch leer: Naturwissenschaften (Chemie, Astronomie), Mathematik (Geometrie, Analysis, Statistik), Technik & Informatik (Energie/Werkstoffe, Verkehr/Infrastruktur), Erde & Umwelt (Geologie, Ökologie, Ressourcen), Psychologie (Klinische Psychologie), Philosophie (Erkenntnis/Logik, Metaphysik, Politische Philosophie), Geschichte (Zeitgeschichte), Gesellschaft, Politik & Wirtschaft (Staat/Recht, Soziologie, Internationale Beziehungen), Sprache & Literatur (Sprachen, Literatur, Schreiben), Religionen & Weltanschauungen (Religionswissenschaft, Säkular)
+- [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie
+- [ ] Artikel mit Status "teils umstritten" (Arbeitsgedächtnis, Hanse, Reformation) bei Gelegenheit an Fachliteratur nachprüfen
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Psychologie (Kognition, Sozialpsychologie), Geschichte (Mittelalter, Neuzeit) und Technik & Informatik (KI, Energie).
+1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Philosophie (Erkenntnis/Logik, Metaphysik, Politische Philosophie), Gesellschaft, Politik & Wirtschaft (Staat/Recht, Soziologie) und Mathematik (Geometrie, Statistik).
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 

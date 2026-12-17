@@ -5,7 +5,7 @@ bereich: naturwissenschaften
 unterbereich: physik
 tags: [physik, thermodynamik, information, irreversibilität]
 status: gesichert
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-17
 kurzfassung: Entropie ist eine Zustandsgröße, die beschreibt, wie viele mikroskopische Anordnungen zu einem beobachtbaren makroskopischen Zustand passen. Der zweite Hauptsatz der Thermodynamik besagt, dass die Gesamtentropie eines abgeschlossenen Systems nicht abnimmt. Der oft gebrauchte Kurzschluss "Entropie ist Unordnung" ist eine Vereinfachung, die je nach Kontext irreführt.
 verwandt: [photosynthese, kryptografie]
 quellen:
@@ -23,7 +23,7 @@ Entropie tritt in der Thermodynamik zuerst als eine Größe auf, die bei reversi
 
 Der **zweite Hauptsatz** sagt, dass die Entropie in einem abgeschlossenen System im Laufe der Zeit nicht kleiner wird. Daraus folgt die Richtung vieler Vorgänge: Wärme fließt von warm nach kalt, Gase vermischen sich, Reibung erzeugt Wärme. Die Umkehrung ist nicht verboten, aber extrem unwahrscheinlich.
 
-Wichtig ist die Abgrenzung zum Alltagssprachgebrauch. "Unordnung" ist keine physikalische Größe; gemeint ist die Zahl der Realisierungsmöglichkeiten unter den jeweils relevanten Zwangsbedingungen. In manchen Systemen nimmt die anschauliche Ordnung zu, während die Entropie steigt – etwa bei der Selbstorganisation von Strukturen in einem offenen System, das Energie austauscht. Der zweite Hauptsatz gilt für das Gesamtsystem, nicht für jeden Teil.
+Wichtig ist die Abgrenzung zum Alltagssprachgebrauch. "Unordnung" ist keine physikalische Größe; gemeint ist die Zahl der Realisierungsmöglichkeiten unter den jeweils relevanten Zwangsbedingungen. Die Frankfurter FAQ zu Fehldeutungen des Hauptsatzes führt aus, dass in einem abgeschlossenen Gesamtsystem die Entropie eines Teilsystems sinken kann, während die Gesamtentropie wächst – etwa wenn Wärme von einem Teil auf ein anderes übergeht. Anschauliche Ordnung und Entropie müssen deshalb nicht in dieselbe Richtung laufen; der zweite Hauptsatz gilt für das Gesamtsystem, nicht für jeden Teil.
 
 ### Entropie in der Informationstheorie
 
@@ -46,4 +46,4 @@ In der Informationstheorie bezeichnet Entropie den mittleren Informationsgehalt 
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14.
+Letzte Prüfung der Angaben: 2026-12-17.

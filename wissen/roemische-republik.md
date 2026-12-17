@@ -5,7 +5,7 @@ bereich: geschichte
 unterbereich: antike
 tags: [geschichte, antike, rom, verfassung, republik]
 status: gesichert
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-17
 kurzfassung: Die Römische Republik war die Staatsform Roms von der traditionell mit 509 v. Chr. datierten Vertreibung der Könige bis zur Begründung des Prinzipats unter Augustus im späten 1. Jahrhundert v. Chr. Ihre Ordnung beruhte auf jährlich wechselnden Magistraten, dem Senat und Volksversammlungen. Polybios beschrieb sie als Mischverfassung, die monarchische, aristokratische und demokratische Elemente verbinde.
 verwandt: []
 quellen:
@@ -49,4 +49,4 @@ Ein Artikel zur römischen Kaiserzeit sowie zu antiker Wirtschaftsgeschichte ist
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14.
+Letzte Prüfung der Angaben: 2026-12-17.
