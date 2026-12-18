@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-17
+zuletzt_geprueft: 2026-12-18
 ---
 
 # Fortschritt
@@ -16,6 +16,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 2 (2026-12-15): 5 neue Artikel (Antibiotikaresistenz, Depression, Bauhaus, Stummfilm, Fünf Säulen des Islam). Damit hat jeder der 12 Hauptbereiche mindestens einen Artikel. 15 Artikel insgesamt. Inflation und Kryptografie geprüft; bei Inflation fehlte eine Quelle für das 2-Prozent-Ziel der EZB, sie wurde ergänzt.
 - Lauf 3 (2026-12-16): 5 neue Artikel (Immunsystem, Diabetes mellitus, Buddhismus, Kubismus, Jazz). Erstmals Artikel in Medizin-Grundlagen, Krankheiten, asiatischer Religion, bildender Kunst und Musik. 20 Artikel insgesamt. Photosynthese und Primzahlen geprüft: alle sechs Quellen erreichbar, Aussagen gültig, keine Inhaltsänderung nötig, nur Prüfdatum aktualisiert.
 - Lauf 4 (2026-12-17): 5 neue Artikel (Kognitive Dissonanz, Arbeitsgedächtnis, Hanse, Reformation, Neuronale Netze). Erstmals Artikel in Sozialpsychologie, Kognition, Mittelalter, Neuzeit und KI. 25 Artikel insgesamt. Entropie und Römische Republik geprüft: Quellen erreichbar, Aussagen bestehen; bei Entropie eine Formulierung zur Entropieabnahme in Teilsystemen präzisiert (Grund: die herangezogene Frankfurter FAQ beschreibt Teilsysteme eines abgeschlossenen Gesamtsystems, nicht offene Systeme), sonst nur Prüfdatum.
+- Lauf 5 (2026-12-18): 5 neue Artikel (Induktionsproblem, Kausalität, Gewaltenteilung, Satz des Pythagoras, Plattentektonik). Erstmals Artikel in Erkenntnis/Logik, Metaphysik, Staat/Recht, Geometrie und Geologie. 30 Artikel insgesamt. Klimawandel und Erstspracherwerb geprüft: beim Klimawandel war der DWD-Link tot (404) und wurde auf die aktuelle Überblicksseite geändert, außerdem die Angabe zur Klimasensitivität an der IPCC-Zusammenfassung für politische Entscheidungsträger belegt und präzisiert (bester Schätzwert 3 Grad, wahrscheinlich 2,5 bis 4 Grad); beim Erstspracherwerb keine Inhaltsänderung nötig.
 
 ## Erledigt
 
@@ -36,19 +37,23 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 3: Photosynthese und Primzahlen geprüft, Quellen erreichbar, Aussagen unverändert
 - [x] Lauf 4: Psychologie (Kognitive Dissonanz, Arbeitsgedächtnis), Geschichte (Hanse, Reformation) und Technik & Informatik (Neuronale Netze) ergänzt
 - [x] Lauf 4: Entropie und Römische Republik geprüft; bei Entropie eine Aussage zur Entropieabnahme in Teilsystemen präzisiert, bei Römischer Republik keine Inhaltsänderung
+- [x] Lauf 5: Philosophie (Induktionsproblem, Kausalität), Gesellschaft, Politik & Wirtschaft (Gewaltenteilung), Mathematik (Satz des Pythagoras) und Erde & Umwelt (Plattentektonik) ergänzt
+- [x] Lauf 5: Klimawandel geprüft, toten DWD-Link ersetzt und Klimasensitivität mit der IPCC-SPM belegt; Erstspracherwerb geprüft, Quellen erreichbar, Aussagen unverändert
 
 ## Offen
 
+- [ ] Unterbereiche ohne Artikel füllen: 18 der 48 Unterbereiche sind noch leer
+- [ ] Artikelzahl ausbauen (aktuell 30 Artikel bei 48 Unterbereichen; die belegten Unterbereiche haben je einen Artikel)
+- [ ] Noch leer: Naturwissenschaften (Chemie, Astronomie), Mathematik (Analysis, Statistik), Technik & Informatik (Energie/Werkstoffe, Verkehr/Infrastruktur), Erde & Umwelt (Ökologie, Ressourcen), Psychologie (Klinische Psychologie), Philosophie (Politische Philosophie), Geschichte (Zeitgeschichte), Gesellschaft, Politik & Wirtschaft (Soziologie, Internationale Beziehungen), Sprache & Literatur (Sprachen, Literatur, Schreiben), Religionen & Weltanschauungen (Religionswissenschaft, Säkular)
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
-- [ ] Unterbereiche ohne Artikel füllen: 23 der 48 Unterbereiche sind noch leer
-- [ ] Artikelzahl ausbauen (aktuell 25 Artikel bei 48 Unterbereichen; die belegten Unterbereiche haben je einen Artikel)
-- [ ] Noch leer: Naturwissenschaften (Chemie, Astronomie), Mathematik (Geometrie, Analysis, Statistik), Technik & Informatik (Energie/Werkstoffe, Verkehr/Infrastruktur), Erde & Umwelt (Geologie, Ökologie, Ressourcen), Psychologie (Klinische Psychologie), Philosophie (Erkenntnis/Logik, Metaphysik, Politische Philosophie), Geschichte (Zeitgeschichte), Gesellschaft, Politik & Wirtschaft (Staat/Recht, Soziologie, Internationale Beziehungen), Sprache & Literatur (Sprachen, Literatur, Schreiben), Religionen & Weltanschauungen (Religionswissenschaft, Säkular)
-- [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie
-- [ ] Artikel mit Status "teils umstritten" (Arbeitsgedächtnis, Hanse, Reformation) bei Gelegenheit an Fachliteratur nachprüfen
+- [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte
+- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem
+- [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Philosophie (Erkenntnis/Logik, Metaphysik, Politische Philosophie), Gesellschaft, Politik & Wirtschaft (Staat/Recht, Soziologie) und Mathematik (Geometrie, Statistik).
+1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Naturwissenschaften (Chemie, Astronomie), Mathematik (Analysis, Statistik), Gesellschaft, Politik & Wirtschaft (Soziologie) und Sprache & Literatur (Sprachen, Literatur).
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 

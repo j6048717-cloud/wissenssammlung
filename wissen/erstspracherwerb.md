@@ -5,7 +5,7 @@ bereich: sprache-literatur
 unterbereich: sprachwissenschaft
 tags: [sprache, entwicklung, kindheit, linguistik]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-18
 kurzfassung: Erstspracherwerb ist der Erwerb der ersten Sprache in der Kindheit, weitgehend ohne systematischen Unterricht. Kinder durchlaufen dabei ähnliche Meilensteine vom Lallen über Ein- und Zweiwortsätze bis zu komplexeren Strukturen. Wie viel dabei angeboren ist und wie viel aus der Umwelt kommt, ist bis heute Gegenstand unterschiedlicher Erklärungsansätze.
 verwandt: [bindungstheorie]
 quellen:
@@ -52,4 +52,4 @@ Weniger klar bzw. **umstritten**: ob es eine kritische Phase mit harter Grenze g
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14.
+Letzte Prüfung der Angaben: 2026-12-18.

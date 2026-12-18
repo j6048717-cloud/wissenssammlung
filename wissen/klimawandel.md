@@ -5,7 +5,7 @@ bereich: erde-umwelt
 unterbereich: klima
 tags: [klima, co2, ipcc, physik, umwelt]
 status: gesichert
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-18
 kurzfassung: Der Treibhauseffekt ist ein physikalischer Mechanismus, durch den bestimmte Gase die Wärmeabstrahlung der Erde zurückhalten. Durch menschliche Emissionen dieser Gase verstärkt sich dieser Effekt und die globale Mitteltemperatur steigt. Der IPCC beziffert die Erwärmung gegenüber der vorindustriellen Zeit auf rund 1,1 Grad Celsius im Mittel der Jahre 2011 bis 2020.
 verwandt: [photosynthese]
 quellen:
@@ -15,9 +15,12 @@ quellen:
   - titel: "Klima und Treibhauseffekt"
     herausgeber: "Umweltbundesamt"
     url: "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt"
+  - titel: "Climate Change 2021: The Physical Science Basis, Summary for Policymakers (AR6 WGI)"
+    herausgeber: "IPCC"
+    url: "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf"
   - titel: "Klimawandel – ein Überblick"
     herausgeber: "Deutscher Wetterdienst"
-    url: "https://dwd.de/DE/klimaumwelt/klimawandel/ueberblick/ueberblick.html"
+    url: "https://www.dwd.de/DE/klimaumwelt/klimawandel/klimawandel_node.html"
 ---
 
 ## Erklärung
@@ -34,7 +37,7 @@ Die Aussagen stützen sich auf mehrere voneinander unabhängige Beobachtungslini
 
 Als gut belegt gilt: Die globale Mitteltemperatur ist seit dem späten 19. Jahrhundert gestiegen, der Großteil der Erwärmung seit Mitte des 20. Jahrhunderts ist menschlichen Ursachen zuzuordnen, und die CO2-Konzentration ist so hoch wie seit sehr langer Zeit nicht.
 
-Weniger sicher bzw. **umstritten in den Details** sind regionale Folgen: Wie stark Niederschlagsmuster, Extremereignisse oder Kipppunkte in einzelnen Regionen ausfallen, ist mit erheblichen Unsicherheiten behaftet. Projektionen sind Szenarien, die von Annahmen über Emissionen und Politik abhängen – keine Vorhersagen im Sinne einer Wettervorhersage. Zur Klimasensitivität nennt der IPCC einen wahrscheinlichen Bereich von etwa 2,5 bis 4 Grad Celsius Erwärmung bei Verdopplung der CO2-Konzentration.
+Weniger sicher bzw. **umstritten in den Details** sind regionale Folgen: Wie stark Niederschlagsmuster, Extremereignisse oder Kipppunkte in einzelnen Regionen ausfallen, ist mit erheblichen Unsicherheiten behaftet. Projektionen sind Szenarien, die von Annahmen über Emissionen und Politik abhängen – keine Vorhersagen im Sinne einer Wettervorhersage. Zur Klimasensitivität nennt der IPCC in der Zusammenfassung für politische Entscheidungsträger einen besten Schätzwert von 3 Grad Celsius Erwärmung bei Verdopplung der CO2-Konzentration, mit einem wahrscheinlichen Bereich von 2,5 bis 4 Grad.
 
 Nicht bestritten ist in der Fachliteratur der grundlegende Mechanismus; bestritten wird teils, wie schnell und wie gleichmäßig Folgen eintreten und welche Maßnahmen wie viel bewirken. Solche Fragen sind politisch aufgeladen und werden oft mit unterschiedlichen Bewertungsmaßstäben beantwortet.
 
@@ -46,8 +49,9 @@ Nicht bestritten ist in der Fachliteratur der grundlegende Mechanismus; bestritt
 
 1. IPCC: Klimawandel 2021 – Eine Zusammenfassung für alle (AR6 WGI) – https://www.ipcc.ch/report/ar6/wg1/downloads/outreach/IPCC_AR6_WGI_SummaryForAll_German.pdf
 2. Umweltbundesamt: Klima und Treibhauseffekt – https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt
-3. Deutscher Wetterdienst: Klimawandel – ein Überblick – https://dwd.de/DE/klimaumwelt/klimawandel/ueberblick/ueberblick.html
+3. IPCC: Climate Change 2021 – The Physical Science Basis, Summary for Policymakers (AR6 WGI) – https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf
+4. Deutscher Wetterdienst: Klimawandel – ein Überblick – https://www.dwd.de/DE/klimaumwelt/klimawandel/klimawandel_node.html
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14.
+Letzte Prüfung der Angaben: 2026-12-18.
