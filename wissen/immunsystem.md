@@ -5,7 +5,7 @@ bereich: medizin-gesundheit
 unterbereich: medizin-grundlagen
 tags: [immunologie, abwehr, antikörper, lymphozyten, infektion]
 status: gesichert
-zuletzt_geprueft: 2026-12-16
+zuletzt_geprueft: 2026-12-19
 kurzfassung: "Das Immunsystem ist das Abwehrsystem des Körpers: Es unterscheidet zwischen körpereigenen und fremden Strukturen und bekämpft Mikroorganismen, Parasiten und veränderte Zellen. Unterschieden werden eine angeborene Immunität, die ohne vorherige Begegnung wirkt, und eine erworbene Immunität, die nach Kontakt mit einem Antigen spezialisierte Abwehrzellen und ein Gedächtnis ausbildet. Das MSD Manual beschreibt eine Immunreaktion in den Schritten Erkennung, Aktivierung, Angriff sowie Kontrolle und Beendigung."
 verwandt: [antibiotikaresistenz]
 quellen:
@@ -52,4 +52,4 @@ Eigene Artikel zu Impfungen und zu Autoimmunerkrankungen sind noch nicht angeleg
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-16.
+Letzte Prüfung der Angaben: 2026-12-19.

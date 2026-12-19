@@ -5,7 +5,7 @@ bereich: psychologie
 unterbereich: entwicklung
 tags: [psychologie, entwicklung, kindheit, beziehung]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-14
+zuletzt_geprueft: 2026-12-19
 kurzfassung: Die Bindungstheorie beschreibt, wie Kinder aus dem Zusammenspiel von Nähebedürfnis und Reaktion der Bezugspersonen innere Erwartungen an Beziehungen aufbauen. Sie geht auf John Bowlby zurück und wurde durch Mary Ainsworth empirisch ausgearbeitet. Die Grundidee der frühen Bindungsmuster gilt als gut belegt, die Übertragung auf spätere Lebensphasen und die Stabilität der Muster werden in der Forschung differenzierter beurteilt.
 verwandt: [erstspracherwerb]
 quellen:
@@ -49,4 +49,4 @@ Gut gestützt ist, dass die Qualität früher Fürsorge mit dem Verhalten in der
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-14. Der Abschnitt zu Grenzen der Übertragbarkeit ist bewusst als umstritten markiert.
+Letzte Prüfung der Angaben: 2026-12-19. Der Abschnitt zu Grenzen der Übertragbarkeit ist bewusst als umstritten markiert.

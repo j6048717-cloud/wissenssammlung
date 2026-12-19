@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-18
+zuletzt_geprueft: 2026-12-19
 ---
 
 # Fortschritt
@@ -17,6 +17,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 3 (2026-12-16): 5 neue Artikel (Immunsystem, Diabetes mellitus, Buddhismus, Kubismus, Jazz). Erstmals Artikel in Medizin-Grundlagen, Krankheiten, asiatischer Religion, bildender Kunst und Musik. 20 Artikel insgesamt. Photosynthese und Primzahlen geprüft: alle sechs Quellen erreichbar, Aussagen gültig, keine Inhaltsänderung nötig, nur Prüfdatum aktualisiert.
 - Lauf 4 (2026-12-17): 5 neue Artikel (Kognitive Dissonanz, Arbeitsgedächtnis, Hanse, Reformation, Neuronale Netze). Erstmals Artikel in Sozialpsychologie, Kognition, Mittelalter, Neuzeit und KI. 25 Artikel insgesamt. Entropie und Römische Republik geprüft: Quellen erreichbar, Aussagen bestehen; bei Entropie eine Formulierung zur Entropieabnahme in Teilsystemen präzisiert (Grund: die herangezogene Frankfurter FAQ beschreibt Teilsysteme eines abgeschlossenen Gesamtsystems, nicht offene Systeme), sonst nur Prüfdatum.
 - Lauf 5 (2026-12-18): 5 neue Artikel (Induktionsproblem, Kausalität, Gewaltenteilung, Satz des Pythagoras, Plattentektonik). Erstmals Artikel in Erkenntnis/Logik, Metaphysik, Staat/Recht, Geometrie und Geologie. 30 Artikel insgesamt. Klimawandel und Erstspracherwerb geprüft: beim Klimawandel war der DWD-Link tot (404) und wurde auf die aktuelle Überblicksseite geändert, außerdem die Angabe zur Klimasensitivität an der IPCC-Zusammenfassung für politische Entscheidungsträger belegt und präzisiert (bester Schätzwert 3 Grad, wahrscheinlich 2,5 bis 4 Grad); beim Erstspracherwerb keine Inhaltsänderung nötig.
+- Lauf 6 (2026-12-19): 5 neue Artikel (Periodensystem, Urknall, Grenzwert, Korrelation, Sozialisation). Erstmals Artikel in Chemie, Astronomie, Analysis, Statistik und Soziologie. 35 Artikel insgesamt. Bindungstheorie und Immunsystem geprüft: Quellen erreichbar, Aussagen durch die Abstracts bzw. den MSD-Text bestätigt, keine Inhaltsänderung, nur Prüfdatum.
 
 ## Erledigt
 
@@ -39,21 +40,24 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 4: Entropie und Römische Republik geprüft; bei Entropie eine Aussage zur Entropieabnahme in Teilsystemen präzisiert, bei Römischer Republik keine Inhaltsänderung
 - [x] Lauf 5: Philosophie (Induktionsproblem, Kausalität), Gesellschaft, Politik & Wirtschaft (Gewaltenteilung), Mathematik (Satz des Pythagoras) und Erde & Umwelt (Plattentektonik) ergänzt
 - [x] Lauf 5: Klimawandel geprüft, toten DWD-Link ersetzt und Klimasensitivität mit der IPCC-SPM belegt; Erstspracherwerb geprüft, Quellen erreichbar, Aussagen unverändert
+- [x] Lauf 6: Naturwissenschaften (Periodensystem, Urknall), Mathematik (Grenzwert, Korrelation) und Gesellschaft, Politik & Wirtschaft (Sozialisation) ergänzt
+- [x] Lauf 6: Bindungstheorie und Immunsystem geprüft, Quellen erreichbar, Aussagen bestätigt, keine Inhaltsänderung
 
 ## Offen
 
-- [ ] Unterbereiche ohne Artikel füllen: 18 der 48 Unterbereiche sind noch leer
-- [ ] Artikelzahl ausbauen (aktuell 30 Artikel bei 48 Unterbereichen; die belegten Unterbereiche haben je einen Artikel)
-- [ ] Noch leer: Naturwissenschaften (Chemie, Astronomie), Mathematik (Analysis, Statistik), Technik & Informatik (Energie/Werkstoffe, Verkehr/Infrastruktur), Erde & Umwelt (Ökologie, Ressourcen), Psychologie (Klinische Psychologie), Philosophie (Politische Philosophie), Geschichte (Zeitgeschichte), Gesellschaft, Politik & Wirtschaft (Soziologie, Internationale Beziehungen), Sprache & Literatur (Sprachen, Literatur, Schreiben), Religionen & Weltanschauungen (Religionswissenschaft, Säkular)
+- [ ] Unterbereiche ohne Artikel füllen: 13 der 48 Unterbereiche sind noch leer
+- [ ] Artikelzahl ausbauen (aktuell 35 Artikel bei 48 Unterbereichen; die belegten Unterbereiche haben je einen Artikel)
+- [ ] Noch leer: Technik & Informatik (Energie/Werkstoffe, Verkehr/Infrastruktur), Erde & Umwelt (Ökologie, Ressourcen), Psychologie (Klinische Psychologie), Philosophie (Politische Philosophie), Geschichte (Zeitgeschichte), Gesellschaft, Politik & Wirtschaft (Internationale Beziehungen), Sprache & Literatur (Sprachen, Literatur, Schreiben), Religionen & Weltanschauungen (Religionswissenschaft, Säkular)
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
-- [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte
+- [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik
 - [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
+- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem und Grenzwert haben derzeit keine verwandten Artikel
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Naturwissenschaften (Chemie, Astronomie), Mathematik (Analysis, Statistik), Gesellschaft, Politik & Wirtschaft (Soziologie) und Sprache & Literatur (Sprachen, Literatur).
+1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Sprache & Literatur (Sprachen, Literatur, Schreiben), Technik & Informatik (Energie/Werkstoffe, Verkehr/Infrastruktur) und Erde & Umwelt (Ökologie, Ressourcen).
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 
