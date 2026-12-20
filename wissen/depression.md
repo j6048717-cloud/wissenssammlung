@@ -5,7 +5,7 @@ bereich: medizin-gesundheit
 unterbereich: psychische-gesundheit
 tags: [psychische gesundheit, depression, diagnose, öffentliche gesundheit]
 status: gesichert
-zuletzt_geprueft: 2026-12-15
+zuletzt_geprueft: 2026-12-20
 kurzfassung: "Depression ist eine häufige psychische Erkrankung mit gedrückter Stimmung, Interessenverlust und weiteren Beschwerden über mindestens zwei Wochen. Sie unterscheidet sich von gewöhnlichen Stimmungsschwankungen und ist behandelbar. Weltweit leben schätzungsweise 322 Millionen Menschen mit einer Depression."
 verwandt: [bindungstheorie]
 quellen:
@@ -62,4 +62,4 @@ Ein eigener Artikel zu Angststörungen und zu Psychotherapie ist noch nicht ange
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-15.
+Letzte Prüfung der Angaben: 2026-12-20.
