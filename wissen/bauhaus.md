@@ -5,13 +5,10 @@ bereich: kunst-musik
 unterbereich: architektur
 tags: [architektur, design, moderne, weimarer republik, kunstschule]
 status: gesichert
-zuletzt_geprueft: 2026-12-15
-kurzfassung: Das Bauhaus war eine deutsche Schule für Gestaltung, Architektur und Kunst, die von 1919 bis 1933 bestand. Gegründet von Walter Gropius in Weimar, zog sie nach Dessau und Berlin und verband Handwerk, Kunst und industrielle Fertigung. Nach der Schließung 1933 trugen emigrierte Mitglieder ihre Ideen in viele Länder.
+zuletzt_geprueft: 2026-12-21
+kurzfassung: "Das Bauhaus war eine deutsche Schule für Gestaltung, Architektur und angewandte Kunst, die von 1919 bis 1933 bestand. Gegründet wurde sie von Walter Gropius, der zwei Weimarer Schulen zusammenführte. Stationen waren Weimar, Dessau und Berlin; nach der Schließung 1933 verbreiteten sich ihre Ideen international."
 verwandt: [stummfilm]
 quellen:
-  - titel: "Das Bauhaus"
-    herausgeber: "Bauhaus-Archiv / Museum für Gestaltung, Berlin"
-    url: "https://www.bauhaus.de/de/das_bauhaus/"
   - titel: "Geschichte des Bauhaus"
     herausgeber: "Bundeszentrale für politische Bildung"
     url: "https://www.bpb.de/themen/zeit-kulturgeschichte/bauhaus/"
@@ -22,25 +19,27 @@ quellen:
 
 ## Erklärung
 
-Das Bauhaus war keine Stilrichtung, sondern zuerst eine Schule. Sie entstand im April 1919 in Weimar, als Walter Gropius die dortige Hochschule für bildende Kunst mit der aufgelösten Kunstgewerbeschule verband und den Namen Staatliches Bauhaus einführte. Nach Darstellung des Bauhaus-Archivs unterzeichnete Gropius seinen Vertrag als Direktor am 12. April 1919; ein förmliches Gründungsdokument gibt es nicht.
+Das Bauhaus war keine Stilrichtung, sondern zuerst eine Schule. Britannica beschreibt sie als Schule für Design, Architektur und angewandte Kunst, die von 1919 bis 1933 in Deutschland bestand und offiziell Staatliches Bauhaus hieß. Gegründet wurde sie vom Architekten Walter Gropius, der nach dieser Darstellung zwei Weimarer Schulen zusammenführte, die Weimar Academy of Arts und die Weimar School of Arts and Crafts.
 
-Der Name geht auf das Wort Hausbau zurück, das umgedreht wurde und so "Haus des Bauens" bedeutet. Das Programm zielte darauf, Kunst und handwerkliche Ausbildung zusammenzuführen und Gestaltung auf industrielle Serienfertigung auszurichten. Britannica beschreibt diese Ausrichtung als Antwort auf die Maschinenproduktion: Nicht Einzelstücke als Luxusware, sondern Entwürfe für die Vervielfältigung sollten im Mittelpunkt stehen.
+Die Bundeszentrale für politische Bildung (bpb) schreibt, im April 1919 sei das "Staatliche Bauhaus in Weimar" eröffnet worden. Die Schule habe nur 14 Jahre bestanden und sei zu erzwungenen Umzügen nach Dessau und Berlin gezwungen worden, habe aber Design und Architektur des 20. Jahrhunderts maßgeblich geprägt.
 
-### Orte und Leitung
+Der Name geht nach Britannica auf das Wort Hausbau zurück, das umgedreht wurde und so "Haus des Bauens" bedeutet.
 
-Die Schule war zunächst in Weimar, ab 1925 in Dessau und in ihren letzten Monaten in Berlin. Nacheinander leiteten Walter Gropius, Hannes Meyer und Ludwig Mies van der Rohe das Bauhaus. Eine geregelte Architektenausbildung gab es erst ab 1927, obwohl der "Bau" programmatisch im Zentrum stand.
+### Orte
 
-### Politik und Ende
+Nach Britannica war die Schule bis 1925 in Weimar, bis 1932 in Dessau und in ihren letzten Monaten in Berlin. Die bpb nennt ebenfalls Weimar, Dessau und Berlin als Stationen.
 
-Das Bauhaus war politisch umkämpft. Nach Darstellung des Bauhaus-Archivs wurde es dreimal aus politischen Gründen geschlossen und musste den Ort wechseln. 1933 wurde es unter dem Druck der Nationalsozialisten zur Auflösung gezwungen. Mitglieder emigrierten unter anderem in die USA, in die Schweiz, nach Russland und nach Israel und verbreiteten die Ideen der Schule international.
+### Ende und Wirkung
 
-### Wirkung
+1933 endete das Bauhaus. Die bpb erklärt seine weltweite Verbreitung unter anderem mit der erzwungenen Emigration großer Teile der künstlerischen Kreise; die Ideen der Schule trugen sich dadurch in andere Länder.
 
-Die Bundeszentrale für politische Bildung nennt die "Bauhaus-Idee" einen der wichtigsten deutschen Kulturexporte und verbindet mit ihr schnörkellose, in Form und Farbe reduzierte Architektur und modernes Design. Zugleich betont sie, das Bauhaus sei vielfältiger und widersprüchlicher gewesen als das verbreitete Bild, und verweist auf die Rolle der Bauhaus-Frauen, die lange wenig beachtet wurde.
+Die bpb nennt die "Bauhaus-Idee" heute einen der wichtigsten deutschen Kulturexporte. Mit ihr verbinden sich demnach vor allem schnörkellose, in Form und Farbe reduzierte Architektur, schlichte wie elegante Funktionalität sowie klares und scheinbar zeitlos modernes Design.
 
 ### Unsicheres und Umstrittenes
 
-"Bauhaus-Stil" ist eine Vereinfachung. Britannica weist darauf hin, dass die tatsächlich entstandenen Arbeiten sehr unterschiedlich waren, auch wenn eine strenge, elegante geometrische Formensprache als typisch gilt. Ebenso ist umstritten, welche Entwürfe und Bauten dem Bauhaus zuzurechnen sind, wenn sie von Mitgliedern nach 1933 oder in anderen Ländern entstanden. Zuschreibungen einzelner Werke sind deshalb oft eine Frage der Definition.
+"Bauhaus-Stil" ist eine Vereinfachung. Die bpb betont ausdrücklich, das Bauhaus sei mehr als ein Stil gewesen und vielfältiger und in sich widersprüchlicher, als das lange gepflegte Bild erkennen lasse. Sie verweist unter anderem auf das Wirken der Bauhaus-Frauen, das lange wenig beachtet worden sei.
+
+Bei der letzten Prüfung war die früher herangezogene Seite des Bauhaus-Archivs unter ihrer alten Adresse nicht mehr erreichbar. Detailangaben, die nur dort belegt waren – etwa ein Unterzeichnungsdatum des Direktorenvertrags, das Fehlen eines Gründungsdokuments, die Zahl politisch bedingter Schließungen, eine Architektenausbildung ab 1927 und die Reihenfolge der Direktoren –, wurden deshalb aus dem Artikel entfernt. Sie können wieder aufgenommen werden, sobald eine dauerhaft erreichbare Quelle sie stützt.
 
 ## Verwandte Themen
 
@@ -50,10 +49,9 @@ Ein eigener Artikel zur Architektur der Moderne ist noch nicht angelegt.
 
 ## Quellen
 
-1. Bauhaus-Archiv / Museum für Gestaltung, Berlin: Das Bauhaus – https://www.bauhaus.de/de/das_bauhaus/
-2. Bundeszentrale für politische Bildung: Geschichte des Bauhaus – https://www.bpb.de/themen/zeit-kulturgeschichte/bauhaus/
-3. Encyclopaedia Britannica: Bauhaus, Stand 30. Oktober 2026 – https://www.britannica.com/topic/Bauhaus
+1. Bundeszentrale für politische Bildung: Geschichte des Bauhaus, https://www.bpb.de/themen/zeit-kulturgeschichte/bauhaus/ (abgerufen am 21.12.2026)
+2. Encyclopaedia Britannica: Bauhaus, https://www.britannica.com/topic/Bauhaus (abgerufen am 21.12.2026)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-15.
+Letzte Prüfung der Angaben: 2026-12-21.

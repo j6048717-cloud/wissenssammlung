@@ -5,7 +5,7 @@ bereich: religionen-weltanschauungen
 unterbereich: asiatisch
 tags: [buddhismus, religion, asien, vier edle wahrheiten, meditation]
 status: gesichert
-zuletzt_geprueft: 2026-12-16
+zuletzt_geprueft: 2026-12-21
 kurzfassung: "Der Buddhismus ist eine Religion und Lehre, die auf Siddhartha Gautama, den Buddha, zurückgeht und in Nordostindien zwischen dem 6. und 4. Jahrhundert vor unserer Zeit entstand. Im Zentrum stehen die Vier Edlen Wahrheiten und der Achtfache Pfad, die auf die Überwindung von Leid und das Nirwana zielen. Verbreitet ist der Buddhismus vor allem in Asien; die großen Richtungen sind Theravada, Mahayana und Vajrayana."
 verwandt: [fuenf-saeulen-des-islam]
 quellen:
@@ -58,4 +58,4 @@ Eigene Artikel zu Hinduismus, Meditation und den buddhistischen Schulen sind noc
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-16.
+Letzte Prüfung der Angaben: 2026-12-21.
