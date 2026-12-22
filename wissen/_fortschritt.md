@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-21
+zuletzt_geprueft: 2026-12-22
 ---
 
 # Fortschritt
@@ -20,6 +20,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 6 (2026-12-19): 5 neue Artikel (Periodensystem, Urknall, Grenzwert, Korrelation, Sozialisation). Erstmals Artikel in Chemie, Astronomie, Analysis, Statistik und Soziologie. 35 Artikel insgesamt. Bindungstheorie und Immunsystem geprüft: Quellen erreichbar, Aussagen durch die Abstracts bzw. den MSD-Text bestätigt, keine Inhaltsänderung, nur Prüfdatum.
 - Lauf 7 (2026-12-20): 5 neue Artikel (Indogermanische Sprachen, Metapher, Rechtschreibung, Halbleiter, Biodiversität). Erstmals Artikel in Sprache (Sprachen, Literatur, Schreiben), Energie/Werkstoffe und Ökologie. 40 Artikel insgesamt. Bei Indogermanische Sprachen und Metapher waren Britannica-Seiten nur als Kurzfassung abrufbar, deshalb Wikipedia bzw. Stanford Encyclopedia ergänzend herangezogen und im Artikeltext offengelegt. Depression und Jazz geprüft: WHO-Zahlen und RKI-Angaben stimmen mit den aktuellen Seiten überein, Jazz-Merkmale durch Britannica-Kurzfassung bestätigt, keine Inhaltsänderung, nur Prüfdatum.
 - Lauf 8 (2026-12-21): 5 neue Artikel (Angststörungen, Gerechtigkeit, Seltene Erden, Vereinte Nationen, Kalter Krieg). Erstmals Artikel in Klinischer Psychologie, Politischer Philosophie, Ressourcen, Internationalen Beziehungen und Zeitgeschichte. 45 Artikel insgesamt. Buddhismus geprüft: Quellen erreichbar, Datierung durch bpb und Britannica bestätigt, keine Inhaltsänderung. Bauhaus geprüft: die früher genutzte Archivseite /de/das_bauhaus/ liefert 404, nicht mehr belegte Detailangaben wurden entfernt und der Abschnitt auf bpb und Britannica umgestellt.
+- Lauf 9 (2026-12-22): 5 neue Artikel (Verkehrssicherheit, Monotheismus, Säkularisierung, Herz-Kreislauf-Erkrankungen, Impressionismus). Erstmals Artikel in Verkehr/Infrastruktur, Religionswissenschaft und Säkular; damit ist jeder der 48 Unterbereiche mindestens einmal belegt. 50 Artikel insgesamt. Hanse und Stummfilm geprüft: Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Länge der Tonbilder auf drei bis vier Minuten präzisiert (Grund: filmportal nennt diese Spanne), bei Hanse nur Prüfdatum geändert.
 
 ## Erledigt
 
@@ -49,26 +50,27 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 8: Psychologie (Angststörungen), Philosophie (Gerechtigkeit), Erde & Umwelt (Seltene Erden), Gesellschaft, Politik & Wirtschaft (Vereinte Nationen) und Geschichte (Kalter Krieg) ergänzt
 - [x] Lauf 8: Buddhismus geprüft, Quellen erreichbar, Datierung bestätigt, keine Inhaltsänderung
 - [x] Lauf 8: Bauhaus geprüft, toten Quellenlink entfernt und nicht mehr belegte Details gestrichen (Grund: Archivseite nicht mehr erreichbar)
+- [x] Lauf 9: Technik & Informatik (Verkehrssicherheit), Religionen & Weltanschauungen (Monotheismus, Säkularisierung), Medizin & Gesundheit (Herz-Kreislauf-Erkrankungen) und Kunst & Musik (Impressionismus) ergänzt
+- [x] Lauf 9: Hanse und Stummfilm geprüft, Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Dauer der Tonbilder präzisiert
 
 ## Offen
 
-- [ ] Unterbereiche ohne Artikel füllen: 3 der 48 Unterbereiche sind noch leer
-- [ ] Artikelzahl ausbauen (aktuell 45 Artikel bei 48 Unterbereichen; die belegten Unterbereiche haben meist einen Artikel)
-- [ ] Noch leer: Technik & Informatik (Verkehr/Infrastruktur), Religionen & Weltanschauungen (Religionswissenschaft, Säkular)
+- [ ] Artikelzahl ausbauen (aktuell 50 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, 46 davon mit genau einem Artikel)
+- [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
-- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit
+- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
 - [ ] Bauhaus: dauerhaft erreichbare Quelle für die entfernten Details suchen (Direktorenvertrag, Zahl der Schließungen, Architekturlehre ab 1927, Direktorenfolge)
 - [ ] Kalter Krieg um eine nicht-amerikanische Darstellung ergänzen
 - [ ] Seltene Erden: Mengen- und Produktionsdaten ergänzen, sobald die USGS-Statistikseiten wieder vollständig abrufbar sind
-- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher und Rechtschreibung haben derzeit keine verwandten Artikel
+- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung und Verkehrssicherheit haben derzeit keine verwandten Artikel
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel in unterbelegten Bereichen anlegen, als Nächstes Religionen & Weltanschauungen (Religionswissenschaft, Säkular) und Technik & Informatik (Verkehr/Infrastruktur), danach zweite Artikel pro Unterbereich und Vertiefung bestehender Themen.
+1. Pro Lauf 5 neue Artikel anlegen, jetzt vor allem als zweite Artikel pro Unterbereich und zur Vertiefung bestehender Themen; danach Lücken bei Quellen und Querverweisen schließen.
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 

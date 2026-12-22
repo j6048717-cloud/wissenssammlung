@@ -5,7 +5,7 @@ bereich: geschichte
 unterbereich: mittelalter
 tags: [mittelalter, handel, norddeutschland, städte, ostsee]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-17
+zuletzt_geprueft: 2026-12-22
 kurzfassung: "Die Hanse war ein Verband vor allem norddeutscher Kaufleute und später der Städte, der vom 12. bis ins 17. Jahrhundert bestand. Ziel war die Sicherheit der Seefahrt und die gemeinsame Vertretung wirtschaftlicher Interessen, besonders im Ausland. Die Hanse prägte den Handel in Nord- und Ostsee; Anfang, Ende und Mitgliederzahl lassen sich nicht exakt bestimmen."
 verwandt: [reformation]
 quellen:
@@ -52,4 +52,4 @@ Eigene Artikel zu Lübeck, zur Kogge und zum Ostseehandel sind noch nicht angele
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-17.
+Letzte Prüfung der Angaben: 2026-12-22.

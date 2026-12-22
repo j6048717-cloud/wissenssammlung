@@ -5,7 +5,7 @@ bereich: kunst-musik
 unterbereich: film-medien
 tags: [film, kinogeschichte, stummfilm, tonfilm, medien]
 status: gesichert
-zuletzt_geprueft: 2026-12-15
+zuletzt_geprueft: 2026-12-22
 kurzfassung: Stummfilm bezeichnet Filme aus der Zeit vor dem Tonfilm, bei denen auf dem Filmmaterial selbst kein Ton aufgezeichnet war. Die Ära reicht von den mittleren 1890er-Jahren bis in die frühen 1930er-Jahre. Vorgeführt wurden diese Filme fast immer mit Musik, Erklärern oder Geräuschen und waren damit nur selten wirklich stumm.
 verwandt: [bauhaus]
 quellen:
@@ -31,7 +31,7 @@ In dieser Zeit entstanden nach Britannica viele grundlegende Techniken des Filme
 
 ### Frühe Tonversuche
 
-Schon vor dem Tonfilm wurde mit Kombinationen von Bild und vorab aufgezeichnetem Ton experimentiert. filmportal.de beschreibt die sogenannten Tonbilder: wenige Minuten lange Kurzfilme, bei denen eine Schellackplatte im Studio abgespielt wurde, während die Darsteller lippensynchron dazu spielten; im Kino liefen Projektor und Grammophon gemeinsam. Ab 1903 in Deutschland vermarktet, hatten Tonbilder ihre Hochphase 1907 bis 1909 und endeten vor dem Ersten Weltkrieg.
+Schon vor dem Tonfilm wurde mit Kombinationen von Bild und vorab aufgezeichnetem Ton experimentiert. filmportal.de beschreibt die sogenannten Tonbilder: drei bis vier Minuten lange Kurzfilme, bei denen eine Schellackplatte im Studio abgespielt wurde, während die Darsteller lippensynchron dazu spielten; im Kino liefen Projektor und Grammophon gemeinsam. Ab 1903 in Deutschland vermarktet, hatten Tonbilder ihre Hochphase 1907 bis 1909 und endeten vor dem Ersten Weltkrieg.
 
 ### Unsicheres und Umstrittenes
 
@@ -50,4 +50,4 @@ Ein eigener Artikel zum Tonfilm und zur Filmgeschichte der Weimarer Republik ist
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-15.
+Letzte Prüfung der Angaben: 2026-12-22.
