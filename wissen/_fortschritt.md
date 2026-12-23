@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-22
+zuletzt_geprueft: 2026-12-23
 ---
 
 # Fortschritt
@@ -21,6 +21,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 7 (2026-12-20): 5 neue Artikel (Indogermanische Sprachen, Metapher, Rechtschreibung, Halbleiter, Biodiversität). Erstmals Artikel in Sprache (Sprachen, Literatur, Schreiben), Energie/Werkstoffe und Ökologie. 40 Artikel insgesamt. Bei Indogermanische Sprachen und Metapher waren Britannica-Seiten nur als Kurzfassung abrufbar, deshalb Wikipedia bzw. Stanford Encyclopedia ergänzend herangezogen und im Artikeltext offengelegt. Depression und Jazz geprüft: WHO-Zahlen und RKI-Angaben stimmen mit den aktuellen Seiten überein, Jazz-Merkmale durch Britannica-Kurzfassung bestätigt, keine Inhaltsänderung, nur Prüfdatum.
 - Lauf 8 (2026-12-21): 5 neue Artikel (Angststörungen, Gerechtigkeit, Seltene Erden, Vereinte Nationen, Kalter Krieg). Erstmals Artikel in Klinischer Psychologie, Politischer Philosophie, Ressourcen, Internationalen Beziehungen und Zeitgeschichte. 45 Artikel insgesamt. Buddhismus geprüft: Quellen erreichbar, Datierung durch bpb und Britannica bestätigt, keine Inhaltsänderung. Bauhaus geprüft: die früher genutzte Archivseite /de/das_bauhaus/ liefert 404, nicht mehr belegte Detailangaben wurden entfernt und der Abschnitt auf bpb und Britannica umgestellt.
 - Lauf 9 (2026-12-22): 5 neue Artikel (Verkehrssicherheit, Monotheismus, Säkularisierung, Herz-Kreislauf-Erkrankungen, Impressionismus). Erstmals Artikel in Verkehr/Infrastruktur, Religionswissenschaft und Säkular; damit ist jeder der 48 Unterbereiche mindestens einmal belegt. 50 Artikel insgesamt. Hanse und Stummfilm geprüft: Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Länge der Tonbilder auf drei bis vier Minuten präzisiert (Grund: filmportal nennt diese Spanne), bei Hanse nur Prüfdatum geändert.
+- Lauf 10 (2026-12-23): 5 neue Artikel (Schwarzes Loch, Vulkan, Impfquote, Föderalismus, Geldpolitik). Damit haben Astronomie, Geologie, Prävention, Staat/Recht und Mikro/Makro je einen zweiten Artikel; 55 Artikel insgesamt. Kubismus und Reformation geprüft: Quellen erreichbar, Angaben durch Tate bzw. Britannica und die bpb bestätigt, keine Inhaltsänderung, nur Prüfdatum.
 
 ## Erledigt
 
@@ -52,19 +53,23 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 8: Bauhaus geprüft, toten Quellenlink entfernt und nicht mehr belegte Details gestrichen (Grund: Archivseite nicht mehr erreichbar)
 - [x] Lauf 9: Technik & Informatik (Verkehrssicherheit), Religionen & Weltanschauungen (Monotheismus, Säkularisierung), Medizin & Gesundheit (Herz-Kreislauf-Erkrankungen) und Kunst & Musik (Impressionismus) ergänzt
 - [x] Lauf 9: Hanse und Stummfilm geprüft, Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Dauer der Tonbilder präzisiert
+- [x] Lauf 10: Naturwissenschaften (Schwarzes Loch), Erde & Umwelt (Vulkan), Medizin & Gesundheit (Impfquote), Gesellschaft, Politik & Wirtschaft (Föderalismus, Geldpolitik) ergänzt
+- [x] Lauf 10: Kubismus und Reformation geprüft, Quellen erreichbar, Aussagen bestätigt, nur Prüfdatum geändert
 
 ## Offen
 
-- [ ] Artikelzahl ausbauen (aktuell 50 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, 46 davon mit genau einem Artikel)
+- [ ] Artikelzahl ausbauen (aktuell 55 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, die meisten mit einem oder zwei Artikeln)
 - [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
 - [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
 - [ ] Bauhaus: dauerhaft erreichbare Quelle für die entfernten Details suchen (Direktorenvertrag, Zahl der Schließungen, Architekturlehre ab 1927, Direktorenfolge)
 - [ ] Kalter Krieg um eine nicht-amerikanische Darstellung ergänzen
+- [ ] Geldpolitik stützt sich nur auf zwei Seiten der EZB; unabhängige oder wissenschaftliche Darstellung ergänzen
+- [ ] Föderalismus: Britannica nur als Begriffsbestimmung herangezogen, Volltext bei Gelegenheit prüfen und Abschnitt zu Verfassung und Machtaufteilung ausbauen
 - [ ] Seltene Erden: Mengen- und Produktionsdaten ergänzen, sobald die USGS-Statistikseiten wieder vollständig abrufbar sind
 - [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung und Verkehrssicherheit haben derzeit keine verwandten Artikel
 

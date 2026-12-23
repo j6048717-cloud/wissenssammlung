@@ -5,7 +5,7 @@ bereich: kunst-musik
 unterbereich: bildende-kunst
 tags: [kunstgeschichte, moderne, malerei, picasso, braque]
 status: gesichert
-zuletzt_geprueft: 2026-12-16
+zuletzt_geprueft: 2026-12-23
 kurzfassung: "Der Kubismus ist eine Stilrichtung der bildenden Kunst, die um 1907 bis 1908 in Paris von Pablo Picasso und Georges Braque entwickelt wurde. Kubistische Bilder zeigen mehrere Ansichten eines Gegenstands im selben Bild und zerlegen Formen in Flächen, statt einen illusionistischen Raum mit Zentralperspektive zu erzeugen. Unterschieden werden eine analytische und eine synthetische Phase."
 verwandt: [bauhaus]
 quellen:
@@ -52,4 +52,4 @@ Ein eigener Artikel zur Zentralperspektive und zur Geschichte der Malerei ist no
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-16.
+Letzte Prüfung der Angaben: 2026-12-23.

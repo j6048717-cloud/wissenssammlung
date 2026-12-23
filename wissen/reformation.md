@@ -5,7 +5,7 @@ bereich: geschichte
 unterbereich: neuzeit
 tags: [neuzeit, kirchengeschichte, luther, ablass, protestantismus]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-17
+zuletzt_geprueft: 2026-12-23
 kurzfassung: "Die Reformation war eine religiöse Umbruchsbewegung im Westen des 16. Jahrhunderts, aus der die protestantischen Kirchen hervorgingen. Als traditioneller Beginn gilt Martin Luthers Kritik an der Ablasspraxis im Jahr 1517, als Hauptfiguren nennt Britannica Luther und Johannes Calvin. Ob Luther seine 95 Thesen tatsächlich an die Wittenberger Schlosskirche schlug, ist in der Forschung umstritten."
 verwandt: [hanse]
 quellen:
@@ -50,4 +50,4 @@ Eigene Artikel zu Martin Luther, zum Ablass und zum Konfessionalisierung sind no
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-17.
+Letzte Prüfung der Angaben: 2026-12-23.
