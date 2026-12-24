@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-23
+zuletzt_geprueft: 2026-12-24
 ---
 
 # Fortschritt
@@ -22,6 +22,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 8 (2026-12-21): 5 neue Artikel (Angststörungen, Gerechtigkeit, Seltene Erden, Vereinte Nationen, Kalter Krieg). Erstmals Artikel in Klinischer Psychologie, Politischer Philosophie, Ressourcen, Internationalen Beziehungen und Zeitgeschichte. 45 Artikel insgesamt. Buddhismus geprüft: Quellen erreichbar, Datierung durch bpb und Britannica bestätigt, keine Inhaltsänderung. Bauhaus geprüft: die früher genutzte Archivseite /de/das_bauhaus/ liefert 404, nicht mehr belegte Detailangaben wurden entfernt und der Abschnitt auf bpb und Britannica umgestellt.
 - Lauf 9 (2026-12-22): 5 neue Artikel (Verkehrssicherheit, Monotheismus, Säkularisierung, Herz-Kreislauf-Erkrankungen, Impressionismus). Erstmals Artikel in Verkehr/Infrastruktur, Religionswissenschaft und Säkular; damit ist jeder der 48 Unterbereiche mindestens einmal belegt. 50 Artikel insgesamt. Hanse und Stummfilm geprüft: Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Länge der Tonbilder auf drei bis vier Minuten präzisiert (Grund: filmportal nennt diese Spanne), bei Hanse nur Prüfdatum geändert.
 - Lauf 10 (2026-12-23): 5 neue Artikel (Schwarzes Loch, Vulkan, Impfquote, Föderalismus, Geldpolitik). Damit haben Astronomie, Geologie, Prävention, Staat/Recht und Mikro/Makro je einen zweiten Artikel; 55 Artikel insgesamt. Kubismus und Reformation geprüft: Quellen erreichbar, Angaben durch Tate bzw. Britannica und die bpb bestätigt, keine Inhaltsänderung, nur Prüfdatum.
+- Lauf 11 (2026-12-24): 5 neue Artikel (Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit). Vertreten sind Kunst & Musik, Medizin & Gesundheit, Religionen & Weltanschauungen, Gesellschaft, Politik & Wirtschaft und Mathematik; 60 Artikel insgesamt. Primzahlen und Römische Republik geprüft: Quellen erreichbar, die geprüften Aussagen stimmen mit den Seiten überein, keine Inhaltsänderung, nur Prüfdatum.
 
 ## Erledigt
 
@@ -55,23 +56,27 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 9: Hanse und Stummfilm geprüft, Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Dauer der Tonbilder präzisiert
 - [x] Lauf 10: Naturwissenschaften (Schwarzes Loch), Erde & Umwelt (Vulkan), Medizin & Gesundheit (Impfquote), Gesellschaft, Politik & Wirtschaft (Föderalismus, Geldpolitik) ergänzt
 - [x] Lauf 10: Kubismus und Reformation geprüft, Quellen erreichbar, Aussagen bestätigt, nur Prüfdatum geändert
+- [x] Lauf 11: Kunst & Musik (Gotische Architektur), Medizin & Gesundheit (Demenz), Religionen & Weltanschauungen (Atheismus), Gesellschaft, Politik & Wirtschaft (Menschenrechte) und Mathematik (Wahrscheinlichkeit) ergänzt
+- [x] Lauf 11: Primzahlen und Römische Republik geprüft, Quellen erreichbar, keine Inhaltsänderung, nur Prüfdatum
 
 ## Offen
 
-- [ ] Artikelzahl ausbauen (aktuell 55 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, die meisten mit einem oder zwei Artikeln)
+- [ ] Artikelzahl ausbauen (aktuell 60 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
 - [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
 - [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
 - [ ] Bauhaus: dauerhaft erreichbare Quelle für die entfernten Details suchen (Direktorenvertrag, Zahl der Schließungen, Architekturlehre ab 1927, Direktorenfolge)
 - [ ] Kalter Krieg um eine nicht-amerikanische Darstellung ergänzen
 - [ ] Geldpolitik stützt sich nur auf zwei Seiten der EZB; unabhängige oder wissenschaftliche Darstellung ergänzen
 - [ ] Föderalismus: Britannica nur als Begriffsbestimmung herangezogen, Volltext bei Gelegenheit prüfen und Abschnitt zu Verfassung und Machtaufteilung ausbauen
+- [ ] Atheismus und Wahrscheinlichkeit geben nur die gelesenen Anfangsteile der SEP-Artikel wieder (Begriffe bzw. Axiome); Deutungen, Argumente und Agnostizismus später ergänzen
+- [ ] Römische Republik: Aussage zu Polybios als Mischverfassung wurde bei der Prüfung nicht erneut belegt
 - [ ] Seltene Erden: Mengen- und Produktionsdaten ergänzen, sobald die USGS-Statistikseiten wieder vollständig abrufbar sind
-- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung und Verkehrssicherheit haben derzeit keine verwandten Artikel
+- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung, Verkehrssicherheit und Gotische Architektur haben derzeit keine verwandten Artikel
 
 ## Nächste Schritte
 

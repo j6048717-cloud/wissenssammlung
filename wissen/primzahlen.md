@@ -5,7 +5,7 @@ bereich: mathematik
 unterbereich: zahlentheorie
 tags: [mathematik, zahlentheorie, beweis, kryptografie]
 status: gesichert
-zuletzt_geprueft: 2026-12-16
+zuletzt_geprueft: 2026-12-24
 kurzfassung: Primzahlen sind natürliche Zahlen größer als 1, die nur durch 1 und durch sich selbst teilbar sind. Es gibt unendlich viele von ihnen, und ihre Häufigkeit nimmt mit wachsender Größe langsam ab. Primzahlen sind Grundbausteine der natürlichen Zahlen und spielen in der modernen Kryptografie eine zentrale Rolle.
 verwandt: [kryptografie]
 quellen:
@@ -50,4 +50,4 @@ Verfahren wie RSA nutzen aus, dass die Multiplikation zweier großer Primzahlen 
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-16.
+Letzte Prüfung der Angaben: 2026-12-24.
