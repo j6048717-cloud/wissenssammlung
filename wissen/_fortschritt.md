@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-24
+zuletzt_geprueft: 2026-12-25
 ---
 
 # Fortschritt
@@ -22,7 +22,8 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 8 (2026-12-21): 5 neue Artikel (Angststörungen, Gerechtigkeit, Seltene Erden, Vereinte Nationen, Kalter Krieg). Erstmals Artikel in Klinischer Psychologie, Politischer Philosophie, Ressourcen, Internationalen Beziehungen und Zeitgeschichte. 45 Artikel insgesamt. Buddhismus geprüft: Quellen erreichbar, Datierung durch bpb und Britannica bestätigt, keine Inhaltsänderung. Bauhaus geprüft: die früher genutzte Archivseite /de/das_bauhaus/ liefert 404, nicht mehr belegte Detailangaben wurden entfernt und der Abschnitt auf bpb und Britannica umgestellt.
 - Lauf 9 (2026-12-22): 5 neue Artikel (Verkehrssicherheit, Monotheismus, Säkularisierung, Herz-Kreislauf-Erkrankungen, Impressionismus). Erstmals Artikel in Verkehr/Infrastruktur, Religionswissenschaft und Säkular; damit ist jeder der 48 Unterbereiche mindestens einmal belegt. 50 Artikel insgesamt. Hanse und Stummfilm geprüft: Quellen erreichbar, Aussagen bestätigt; bei Stummfilm die Länge der Tonbilder auf drei bis vier Minuten präzisiert (Grund: filmportal nennt diese Spanne), bei Hanse nur Prüfdatum geändert.
 - Lauf 10 (2026-12-23): 5 neue Artikel (Schwarzes Loch, Vulkan, Impfquote, Föderalismus, Geldpolitik). Damit haben Astronomie, Geologie, Prävention, Staat/Recht und Mikro/Makro je einen zweiten Artikel; 55 Artikel insgesamt. Kubismus und Reformation geprüft: Quellen erreichbar, Angaben durch Tate bzw. Britannica und die bpb bestätigt, keine Inhaltsänderung, nur Prüfdatum.
-- Lauf 11 (2026-12-24): 5 neue Artikel (Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit). Vertreten sind Kunst & Musik, Medizin & Gesundheit, Religionen & Weltanschauungen, Gesellschaft, Politik & Wirtschaft und Mathematik; 60 Artikel insgesamt. Primzahlen und Römische Republik geprüft: Quellen erreichbar, die geprüften Aussagen stimmen mit den Seiten überein, keine Inhaltsänderung, nur Prüfdatum.
+- Lauf 11 (2026-12-24): 5 neue Artikel (Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Kategorischer Imperativ, Kohlenstoffkreislauf, Alexander der Große, Internet). Vertreten sind Kunst & Musik, Medizin & Gesundheit, Religionen & Weltanschauungen, Gesellschaft, Politik & Wirtschaft und Mathematik; 60 Artikel insgesamt. Primzahlen und Römische Republik geprüft: Quellen erreichbar, die geprüften Aussagen stimmen mit den Seiten überein, keine Inhaltsänderung, nur Prüfdatum.
+- Lauf 12 (2026-12-25): 5 neue Artikel (Kategorischer Imperativ, Konformität, Kohlenstoffkreislauf, Alexander der Große, Internet). Vertreten sind Philosophie, Psychologie, Erde & Umwelt, Geschichte sowie Technik & Informatik; 65 Artikel insgesamt. Photosynthese und Kryptografie geprüft: Quellen erreichbar, Kernaussagen bestätigt, nur Prüfdatum; bei beiden einen Querverweis auf den passenden neuen Artikel ergänzt (Grund: neuer Artikel verweist auf sie, Gegenrichtung fehlte).
 
 ## Erledigt
 
@@ -58,14 +59,16 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 10: Kubismus und Reformation geprüft, Quellen erreichbar, Aussagen bestätigt, nur Prüfdatum geändert
 - [x] Lauf 11: Kunst & Musik (Gotische Architektur), Medizin & Gesundheit (Demenz), Religionen & Weltanschauungen (Atheismus), Gesellschaft, Politik & Wirtschaft (Menschenrechte) und Mathematik (Wahrscheinlichkeit) ergänzt
 - [x] Lauf 11: Primzahlen und Römische Republik geprüft, Quellen erreichbar, keine Inhaltsänderung, nur Prüfdatum
+- [x] Lauf 12: Philosophie (Kategorischer Imperativ), Psychologie (Konformität), Erde & Umwelt (Kohlenstoffkreislauf), Geschichte (Alexander der Große) und Technik & Informatik (Internet) ergänzt
+- [x] Lauf 12: Photosynthese und Kryptografie geprüft, Quellen erreichbar, Querverweise auf Kohlenstoffkreislauf bzw. Internet ergänzt
 
 ## Offen
 
-- [ ] Artikelzahl ausbauen (aktuell 60 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
+- [ ] Artikelzahl ausbauen (aktuell 65 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
 - [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
-- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung
+- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ
 - [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
@@ -75,6 +78,10 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [ ] Föderalismus: Britannica nur als Begriffsbestimmung herangezogen, Volltext bei Gelegenheit prüfen und Abschnitt zu Verfassung und Machtaufteilung ausbauen
 - [ ] Atheismus und Wahrscheinlichkeit geben nur die gelesenen Anfangsteile der SEP-Artikel wieder (Begriffe bzw. Axiome); Deutungen, Argumente und Agnostizismus später ergänzen
 - [ ] Römische Republik: Aussage zu Polybios als Mischverfassung wurde bei der Prüfung nicht erneut belegt
+- [ ] Konformität: Die Zahlen stammen aus einer Lehrdarstellung; die Originalarbeiten von Asch und die Wiederholungsdebatte sind nicht geprüft
+- [ ] Internet: Die Quelle ist eine Darstellung von Mitwirkenden (1997); unabhängige Geschichten des Internets und Prioritätsfragen fehlen noch
+- [ ] Alexander der Große: Enzyklopädieartikel zitiert antike Autoren; deren Berichte und die Forschungsliteratur sind nicht geprüft
+- [ ] Photosynthese (Protonengradient) und Kryptografie (einzelne Verfahren, Hashfunktionen, Quantensicherheit) beim letzten Lauf nur teilweise nachgeprüft
 - [ ] Seltene Erden: Mengen- und Produktionsdaten ergänzen, sobald die USGS-Statistikseiten wieder vollständig abrufbar sind
 - [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung, Verkehrssicherheit und Gotische Architektur haben derzeit keine verwandten Artikel
 

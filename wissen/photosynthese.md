@@ -5,9 +5,9 @@ bereich: naturwissenschaften
 unterbereich: biologie
 tags: [biologie, pflanzen, energie, kohlenstoff, sauerstoff]
 status: gesichert
-zuletzt_geprueft: 2026-12-16
+zuletzt_geprueft: 2026-12-25
 kurzfassung: Photosynthese ist der Vorgang, mit dem Pflanzen, Algen und Cyanobakterien Lichtenergie in chemische Energie umwandeln und dabei Kohlenstoffdioxid zu energiereichen organischen Stoffen aufbauen. Der Sauerstoff, den sie dabei freisetzen, entsteht aus der Spaltung von Wasser. Der Prozess ist die energetische Grundlage fast aller Nahrungsnetze und hat die Zusammensetzung der Erdatmosphäre geprägt.
-verwandt: [klimawandel, entropie]
+verwandt: [klimawandel, entropie, kohlenstoffkreislauf]
 quellen:
   - titel: "Photosynthese (Lexikon der Chemie)"
     herausgeber: "Spektrum der Wissenschaft"
@@ -47,6 +47,7 @@ Photosynthese entzieht der Atmosphäre CO2 und speichert Kohlenstoff in Biomasse
 
 - [[klimawandel|Klimawandel]] – Kohlenstoffkreislauf und CO2-Konzentration
 - [[entropie|Entropie]] – Energieumwandlung und Ordnung in physikalischen Systemen
+- [[kohlenstoffkreislauf|Kohlenstoffkreislauf]] – wie Kohlenstoff zwischen Atmosphäre, Ozean und Lebewesen wandert
 
 ## Quellen
 
@@ -56,4 +57,4 @@ Photosynthese entzieht der Atmosphäre CO2 und speichert Kohlenstoff in Biomasse
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-16.
+Letzte Prüfung der Angaben: 2026-12-25. Quellen erreichbar; die Spektrum-Seite bestätigt Lichtreaktion in den Thylakoidmembranen, Wasserspaltung, ATP und NADPH sowie den Calvin-Zyklus. Aussage zum Protonengradienten nicht erneut geprüft. Ergänzt: Verweis auf Kohlenstoffkreislauf.

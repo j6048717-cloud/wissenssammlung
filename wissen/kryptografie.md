@@ -5,9 +5,9 @@ bereich: technik-informatik
 unterbereich: informatik
 tags: [informatik, sicherheit, verschlüsselung, schlüssel, signatur]
 status: gesichert
-zuletzt_geprueft: 2026-12-15
+zuletzt_geprueft: 2026-12-25
 kurzfassung: Kryptografie umfasst Verfahren, mit denen Informationen vor Mitlesen geschützt und ihre Herkunft oder Unverändertheit überprüfbar gemacht werden. Sie unterscheidet symmetrische Verfahren mit einem gemeinsamen Schlüssel und asymmetrische Verfahren mit Schlüsselpaaren. Sicherheit entsteht dabei nicht durch geheime Verfahren, sondern durch geheime Schlüssel und sorgfältige Umsetzung.
-verwandt: [primzahlen, entropie]
+verwandt: [primzahlen, entropie, internet]
 quellen:
   - titel: "Arten der Verschlüsselung"
     herausgeber: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
@@ -41,6 +41,7 @@ Kryptografie schützt nicht gegen schlechte Implementierung, gestohlene Schlüss
 
 - [[primzahlen|Primzahlen]] – mathematische Grundlage von RSA
 - [[entropie|Entropie]] – wie viel Ungewissheit ein Schlüssel bietet
+- [[internet|Internet]] – das Netz, in dem verschlüsselte Kommunikation stattfindet
 
 ## Quellen
 
@@ -49,4 +50,4 @@ Kryptografie schützt nicht gegen schlechte Implementierung, gestohlene Schlüss
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-15. Beide BSI-Quellen am 2026-12-15 erneut aufgerufen; Aussagen unverändert gültig.
+Letzte Prüfung der Angaben: 2026-12-25. Beide BSI-Quellen erreichbar; die Seite zu den Verschlüsselungsarten erneut gelesen und die Aussagen zu symmetrischen und asymmetrischen Verfahren bestätigt. Angaben zu einzelnen Verfahren, Hashfunktionen und zur Quantensicherheit nicht erneut geprüft. Ergänzt: Verweis auf Internet.
