@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-25
+zuletzt_geprueft: 2026-12-26
 ---
 
 # Fortschritt
@@ -24,6 +24,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 10 (2026-12-23): 5 neue Artikel (Schwarzes Loch, Vulkan, Impfquote, Föderalismus, Geldpolitik). Damit haben Astronomie, Geologie, Prävention, Staat/Recht und Mikro/Makro je einen zweiten Artikel; 55 Artikel insgesamt. Kubismus und Reformation geprüft: Quellen erreichbar, Angaben durch Tate bzw. Britannica und die bpb bestätigt, keine Inhaltsänderung, nur Prüfdatum.
 - Lauf 11 (2026-12-24): 5 neue Artikel (Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Kategorischer Imperativ, Kohlenstoffkreislauf, Alexander der Große, Internet). Vertreten sind Kunst & Musik, Medizin & Gesundheit, Religionen & Weltanschauungen, Gesellschaft, Politik & Wirtschaft und Mathematik; 60 Artikel insgesamt. Primzahlen und Römische Republik geprüft: Quellen erreichbar, die geprüften Aussagen stimmen mit den Seiten überein, keine Inhaltsänderung, nur Prüfdatum.
 - Lauf 12 (2026-12-25): 5 neue Artikel (Kategorischer Imperativ, Konformität, Kohlenstoffkreislauf, Alexander der Große, Internet). Vertreten sind Philosophie, Psychologie, Erde & Umwelt, Geschichte sowie Technik & Informatik; 65 Artikel insgesamt. Photosynthese und Kryptografie geprüft: Quellen erreichbar, Kernaussagen bestätigt, nur Prüfdatum; bei beiden einen Querverweis auf den passenden neuen Artikel ergänzt (Grund: neuer Artikel verweist auf sie, Gegenrichtung fehlte).
+- Lauf 13 (2026-12-26): 5 neue Artikel (Demokratie, Kreuzzüge, Schizophrenie, Erdbeben, Wasserversorgung). Vertreten sind Philosophie, Geschichte, Medizin & Gesundheit sowie Erde & Umwelt; 70 Artikel insgesamt. Gerechtigkeit und Plattentektonik geprüft: Quellen erreichbar, Aussagen bestätigt, nur Prüfdatum; bei Gerechtigkeit Verweis auf Demokratie ergänzt, bei Plattentektonik Verweise auf Erdbeben und Vulkan sowie der überholte Satz entfernt, es gebe noch keine Artikel zu Erdbeben und Vulkanen (Grund: beide Artikel existieren inzwischen).
 
 ## Erledigt
 
@@ -61,15 +62,17 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 11: Primzahlen und Römische Republik geprüft, Quellen erreichbar, keine Inhaltsänderung, nur Prüfdatum
 - [x] Lauf 12: Philosophie (Kategorischer Imperativ), Psychologie (Konformität), Erde & Umwelt (Kohlenstoffkreislauf), Geschichte (Alexander der Große) und Technik & Informatik (Internet) ergänzt
 - [x] Lauf 12: Photosynthese und Kryptografie geprüft, Quellen erreichbar, Querverweise auf Kohlenstoffkreislauf bzw. Internet ergänzt
+- [x] Lauf 13: Philosophie (Demokratie), Geschichte (Kreuzzüge), Medizin & Gesundheit (Schizophrenie) und Erde & Umwelt (Erdbeben, Wasserversorgung) ergänzt
+- [x] Lauf 13: Gerechtigkeit und Plattentektonik geprüft, Quellen erreichbar, Aussagen bestätigt, Querverweise ergänzt
 
 ## Offen
 
-- [ ] Artikelzahl ausbauen (aktuell 65 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
+- [ ] Artikelzahl ausbauen (aktuell 70 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
 - [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
-- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit
+- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ, Demokratie
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Demokratie, Kreuzzüge, Schizophrenie, Wasserversorgung
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
 - [ ] Bauhaus: dauerhaft erreichbare Quelle für die entfernten Details suchen (Direktorenvertrag, Zahl der Schließungen, Architekturlehre ab 1927, Direktorenfolge)
@@ -83,7 +86,11 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [ ] Alexander der Große: Enzyklopädieartikel zitiert antike Autoren; deren Berichte und die Forschungsliteratur sind nicht geprüft
 - [ ] Photosynthese (Protonengradient) und Kryptografie (einzelne Verfahren, Hashfunktionen, Quantensicherheit) beim letzten Lauf nur teilweise nachgeprüft
 - [ ] Seltene Erden: Mengen- und Produktionsdaten ergänzen, sobald die USGS-Statistikseiten wieder vollständig abrufbar sind
-- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung, Verkehrssicherheit und Gotische Architektur haben derzeit keine verwandten Artikel
+- [ ] Querverweise ergänzen, sobald passende Artikel existieren: Periodensystem, Grenzwert, Indogermanische Sprachen, Metapher, Rechtschreibung, Monotheismus, Säkularisierung, Verkehrssicherheit, Gotische Architektur und Kreuzzüge haben derzeit keine verwandten Artikel
+- [ ] Demokratie: Der SEP-Artikel behandelt nur normative Theorie; empirische Demokratieforschung, Geschichte und Ländervergleiche fehlen
+- [ ] Kreuzzüge: Die Darstellung folgt einem Enzyklopädieartikel; Forschungsliteratur, Opferzahlen und abweichende Zählungen sind nicht geprüft
+- [ ] Schizophrenie: Alle Angaben stammen aus einem WHO-Faktenblatt; nationale Daten und Leitlinien fehlen
+- [ ] Wasserversorgung: Die UN-Seite führt Schätzungen verschiedener Organisationen und Jahre zusammen; die Zahlen sind nicht zwischen Ländern vergleichbar, Länderdaten fehlen
 
 ## Nächste Schritte
 

@@ -5,9 +5,9 @@ bereich: philosophie
 unterbereich: politische-philosophie
 tags: [politische-philosophie, ethik, recht, verteilung, rawls]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-21
+zuletzt_geprueft: 2026-12-26
 kurzfassung: "Gerechtigkeit ist ein zentraler Begriff der Ethik sowie der Rechts- und politischen Philosophie. Er wird auf einzelne Handlungen, Gesetze, politische Maßnahmen und gesellschaftliche Strukturen angewendet. Der Überblick der Stanford Encyclopedia of Philosophy ordnet verschiedene Unterscheidungen und drei große Theorieströmungen, kommt aber zu dem Schluss, dass keine von ihnen den Begriff vollständig vereinheitlicht."
-verwandt: [utilitarismus]
+verwandt: [utilitarismus, demokratie]
 quellen:
   - titel: "Justice"
     herausgeber: "Stanford Encyclopedia of Philosophy"
@@ -43,6 +43,7 @@ Die Darstellung stützt sich auf eine einzige Übersichtsquelle. Einzelne Positi
 ## Verwandte Themen
 
 - [[utilitarismus|Utilitarismus]]: Der Utilitarismus ist eine der drei Theorien, die der Gerechtigkeitsartikel auf ihre Vereinheitlichungsfähigkeit prüft.
+- [[demokratie|Demokratie]]: Demokratietheorien begründen politische Verfahren unter anderem mit Gerechtigkeit und gleicher Berücksichtigung von Interessen.
 
 ## Quellen
 
@@ -50,4 +51,6 @@ Die Darstellung stützt sich auf eine einzige Übersichtsquelle. Einzelne Positi
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-21.
+Letzte Prüfung der Angaben: 2026-12-26.
+
+Die Quelle wurde am 26.12.2026 erneut geöffnet; die referierten Aussagen waren unverändert. Ergänzt wurde nur der Verweis auf den Artikel Demokratie, der seinerseits auf diesen Artikel verweist.

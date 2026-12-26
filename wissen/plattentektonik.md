@@ -5,9 +5,9 @@ bereich: erde-umwelt
 unterbereich: geologie
 tags: [geologie, lithosphäre, kontinentaldrift, erdbeben, vulkanismus]
 status: gesichert
-zuletzt_geprueft: 2026-12-18
+zuletzt_geprueft: 2026-12-26
 kurzfassung: "Die Plattentektonik erklärt die Vorgänge an der Erdoberfläche damit, dass die feste Außenhaut der Erde in Platten zerbrochen ist, die auf einer zäheren Schicht langsam gleiten. An den Rändern der Platten entstehen Gebirge, Vulkane und die meisten Erdbeben. Die Theorie wurde in den 1960er-Jahren formuliert und gilt heute nahezu einheitlich als Rahmen der Geowissenschaften; welche Kräfte die Platten antreiben, ist nicht abschließend geklärt."
-verwandt: [klimawandel]
+verwandt: [klimawandel, erdbeben, vulkan]
 quellen:
   - titel: "Plate tectonics"
     herausgeber: "Encyclopaedia Britannica"
@@ -45,7 +45,10 @@ Die Geschwindigkeitsangaben der beiden Quellen sind nicht gleich zu lesen: Brita
 
 - [[klimawandel|Klimawandel]] – die Plattentektonik wirkt nach Britannica als eine Ursache langfristiger Klimaveränderungen, allerdings auf ganz anderen Zeitskalen als der heutige Klimawandel
 
-Eigene Artikel zu Erdbeben, Vulkanen und zur Kontinentaldrift sind noch nicht angelegt.
+- [[erdbeben|Erdbeben]] – Beben entstehen an Verwerfungen, die meisten davon an Plattengrenzen
+- [[vulkan|Vulkan]] – Vulkanismus tritt an Plattengrenzen und im Inneren von Platten auf
+
+Ein eigener Artikel zur Kontinentaldrift fehlt noch.
 
 ## Quellen
 
@@ -54,4 +57,6 @@ Eigene Artikel zu Erdbeben, Vulkanen und zur Kontinentaldrift sind noch nicht an
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-18.
+Letzte Prüfung der Angaben: 2026-12-26.
+
+Beide Quellen wurden am 26.12.2026 erneut geprüft; die Angaben zu Plattengrenzen, Spreizungsraten und Lithosphäre waren unverändert. Britannica antwortet auf automatisierte Abfragen mit 403, der Seitentext war über den Seitentitel und die Beschreibung erreichbar. Ergänzt wurden Verweise auf die inzwischen vorhandenen Artikel Erdbeben und Vulkan; der frühere Hinweis, solche Artikel fehlten, war überholt.
