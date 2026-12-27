@@ -5,9 +5,9 @@ bereich: erde-umwelt
 unterbereich: oekologie
 tags: [oekologie, artenvielfalt, genetische-vielfalt, oekosysteme, naturschutz]
 status: gesichert
-zuletzt_geprueft: 2026-12-20
+zuletzt_geprueft: 2026-12-27
 kurzfassung: "Biodiversität bezeichnet die Vielfalt des Lebens an einem Ort oder auf der ganzen Erde. Sie umfasst nach verbreiteter Einteilung drei Ebenen: die genetische Vielfalt innerhalb der Arten, die Vielfalt der Arten und die Vielfalt der Ökosysteme. Gemessen wird sie häufig über die Artenzahl, daneben über genetische Vielfalt und die Besonderheit von Lebensräumen."
-verwandt: [klimawandel, plattentektonik]
+verwandt: [klimawandel, plattentektonik, evolution]
 quellen:
   - titel: "Biodiversity"
     herausgeber: "Encyclopaedia Britannica"
@@ -47,6 +47,7 @@ Die beiden Quellen sind eine Enzyklopädie-Kurzfassung und eine Museumsseite. Fr
 
 - [[klimawandel|Klimawandel]]: Veränderungen des Klimas wirken auf Lebensräume und Arten; der Artikel behandelt die physikalischen Grundlagen.
 - [[plattentektonik|Plattentektonik]]: Das Australian Museum erklärt die Besonderheit der australischen Artenvielfalt auch mit der Trennung des Kontinents von Gondwana.
+- [[evolution|Evolution]]: Die Australian Museum-Seite ordnet genetische Vielfalt auch nach evolutionären Linien ein.
 
 ## Quellen
 
@@ -55,4 +56,6 @@ Die beiden Quellen sind eine Enzyklopädie-Kurzfassung und eine Museumsseite. Fr
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-20.
+Letzte Prüfung der Angaben: 2026-12-27.
+
+Beide Quellen wurden am 27.12.2026 erneut geöffnet; die Angaben zu den drei Ebenen der Vielfalt und zu den Beispielen waren unverändert. Ergänzt wurde ein Verweis auf den Artikel Evolution.

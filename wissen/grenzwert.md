@@ -5,9 +5,9 @@ bereich: mathematik
 unterbereich: analysis
 tags: [analysis, stetigkeit, unendlichkeit, definition, differentialrechnung]
 status: gesichert
-zuletzt_geprueft: 2026-12-19
+zuletzt_geprueft: 2026-12-27
 kurzfassung: "Ein Grenzwert ist der Wert, dem eine Funktion oder Folge an einer Stelle beliebig nahe kommt, ohne ihn dort erreichen zu müssen. Damit lassen sich Funktionswerte auch an Stellen bestimmen, an denen die Funktion selbst nicht definiert ist. Grenzwerte sind die Grundlage der Differential- und Integralrechnung."
-verwandt: []
+verwandt: [ableitung]
 quellen:
   - titel: "Limit"
     herausgeber: "Encyclopaedia Britannica"
@@ -36,7 +36,9 @@ Der Begriff ist in der Mathematik geklärt; offen ist hier nur die Darstellungst
 
 ## Verwandte Themen
 
-Eigene Artikel zu Stetigkeit, Ableitung und Integral sind noch nicht angelegt.
+- [[ableitung|Ableitung]] – Grenzwerte werden zur Berechnung der Ableitung verwendet
+
+Eigene Artikel zu Stetigkeit und Integral fehlen noch.
 
 ## Quellen
 
@@ -44,4 +46,6 @@ Eigene Artikel zu Stetigkeit, Ableitung und Integral sind noch nicht angelegt.
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-19.
+Letzte Prüfung der Angaben: 2026-12-27.
+
+Die Quelle wurde am 27.12.2026 erneut geöffnet; die Aussagen zu Definition und Beispiel waren unverändert. Der Satz, ein Artikel zur Ableitung fehle, war überholt und wurde durch den Verweis ersetzt.
