@@ -5,9 +5,9 @@ bereich: psychologie
 unterbereich: klinische-psychologie
 tags: [psychische-erkrankung, angst, panik, soziale-angst, behandlung]
 status: gesichert
-zuletzt_geprueft: 2026-12-21
+zuletzt_geprueft: 2026-12-28
 kurzfassung: "Angststörungen sind psychische Erkrankungen, bei denen Furcht und Sorge stark, übermäßig und schwer zu kontrollieren sind. Nach Angaben der WHO hatten 2023 weltweit rund 470 Millionen Menschen eine Angststörung; nur etwa jeder vierte Betroffene erhält eine Behandlung. Unterschieden werden unter anderem generalisierte Angststörung, Panikstörung, soziale Angststörung und spezifische Phobien."
-verwandt: [depression]
+verwandt: [depression, zwangsstoerung]
 quellen:
   - titel: "Anxiety disorders"
     herausgeber: "Weltgesundheitsorganisation (WHO)"
@@ -48,12 +48,15 @@ Die beiden Quellen sind Übersichtsdarstellungen von Gesundheitsbehörden, keine
 ## Verwandte Themen
 
 - [[depression|Depression]]: Die WHO nennt Depressionen als häufige Begleiterkrankung und erhöhtes Risiko in beide Richtungen.
+- [[zwangsstoerung|Zwangsstörung]]: Das NIMH nennt Angststörungen als häufige zusätzliche Diagnose bei Zwangsstörungen; die Zwangsstörung ist ein eigenes Krankheitsbild.
 
 ## Quellen
 
-1. Weltgesundheitsorganisation: "Anxiety disorders", https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (abgerufen am 21.12.2026)
-2. National Institute of Mental Health: "Anxiety Disorders", https://www.nimh.nih.gov/health/topics/anxiety-disorders (abgerufen am 21.12.2026)
+1. Weltgesundheitsorganisation: "Anxiety disorders", https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (abgerufen am 28.12.2026)
+2. National Institute of Mental Health: "Anxiety Disorders", https://www.nimh.nih.gov/health/topics/anxiety-disorders (abgerufen am 28.12.2026)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-21.
+Letzte Prüfung der Angaben: 2026-12-28.
+
+Am 28.12.2026 wurden beide Quellen erneut aufgerufen und die Angaben zu Verbreitung, Symptomen und Risikofaktoren geprüft; ergänzt wurde nur der Link zur Zwangsstörung.

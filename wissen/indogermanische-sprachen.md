@@ -5,9 +5,9 @@ bereich: sprache-literatur
 unterbereich: sprachen
 tags: [sprachfamilie, linguistik, sprachgeschichte, indogermanistik]
 status: gesichert
-zuletzt_geprueft: 2026-12-20
+zuletzt_geprueft: 2026-12-28
 kurzfassung: "Die indogermanischen oder indoeuropäischen Sprachen bilden die sprecherreichste Sprachfamilie der Welt. Zu ihr gehören unter anderem die germanischen, romanischen, slawischen, baltischen und keltischen Sprachen, Griechisch, Albanisch, Armenisch, die iranischen und die indoarischen Sprachen. Als gemeinsamer Ursprung wird eine vorgeschichtliche Grundsprache angenommen, die aus dem Vergleich der Einzelsprachen erschlossen wurde."
-verwandt: []
+verwandt: [latein]
 quellen:
   - titel: "Indo-European languages"
     herausgeber: "Encyclopaedia Britannica"
@@ -37,13 +37,15 @@ Wichtig ist die Abgrenzung: Nicht alle in Indien und nicht alle in Europa gespro
 
 ## Verwandte Themen
 
-Einen eigenen Artikel zu einer einzelnen Sprachfamilie oder zur historischen Sprachwissenschaft gibt es noch nicht. Der Artikel [[erstspracherwerb|Erstspracherwerb]] behandelt, wie ein Kind eine Sprache erwirbt, nicht die Verwandtschaft von Sprachen.
+Der Artikel [[latein|Latein]] behandelt eine einzelne Sprache der Familie und ihre Geschichte; [[erstspracherwerb|Erstspracherwerb]] behandelt, wie ein Kind eine Sprache erwirbt, nicht die Verwandtschaft von Sprachen.
 
 ## Quellen
 
-1. Encyclopaedia Britannica: "Indo-European languages", https://www.britannica.com/topic/Indo-European-languages (abgerufen am 20.12.2026)
-2. Wikipedia: "Indogermanische Sprachen", https://de.wikipedia.org/wiki/Indogermanische_Sprachen (abgerufen am 20.12.2026)
+1. Encyclopaedia Britannica: "Indo-European languages", https://www.britannica.com/topic/Indo-European-languages (abgerufen am 28.12.2026)
+2. Wikipedia: "Indogermanische Sprachen", https://de.wikipedia.org/wiki/Indogermanische_Sprachen (abgerufen am 28.12.2026)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-20.
+Letzte Prüfung der Angaben: 2026-12-28.
+
+Am 28.12.2026 wurden beide Quellen erneut aufgerufen; der veraltete Satz, es gebe noch keinen Artikel zu einer Einzelsprache, wurde durch den Link auf Latein ersetzt.
