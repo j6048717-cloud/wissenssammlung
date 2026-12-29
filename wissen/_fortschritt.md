@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2026-12-28
+zuletzt_geprueft: 2026-12-29
 ---
 
 # Fortschritt
@@ -27,6 +27,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 13 (2026-12-26): 5 neue Artikel (Demokratie, Kreuzzüge, Schizophrenie, Erdbeben, Wasserversorgung). Vertreten sind Philosophie, Geschichte, Medizin & Gesundheit sowie Erde & Umwelt; 70 Artikel insgesamt. Gerechtigkeit und Plattentektonik geprüft: Quellen erreichbar, Aussagen bestätigt, nur Prüfdatum; bei Gerechtigkeit Verweis auf Demokratie ergänzt, bei Plattentektonik Verweise auf Erdbeben und Vulkan sowie der überholte Satz entfernt, es gebe noch keine Artikel zu Erdbeben und Vulkanen (Grund: beide Artikel existieren inzwischen).
 - Lauf 14 (2026-12-27): 5 neue Artikel (Evolution, Buchdruck, Turing-Test, Ableitung, Zehn Gebote). Vertreten sind Naturwissenschaften, Geschichte, Technik & Informatik, Mathematik und Religionen & Weltanschauungen; 75 Artikel insgesamt. Grenzwert und Biodiversität geprüft: Quellen erreichbar, Aussagen bestätigt, nur Prüfdatum; bei Grenzwert der überholte Satz entfernt, es gebe noch keinen Artikel zur Ableitung, und der Verweis ergänzt; bei Biodiversität Verweis auf Evolution ergänzt.
 - Lauf 15 (2026-12-28): 5 neue Artikel (Relativitätstheorie, Chemische Bindung, Zwangsstörung, Solarzelle, Latein). Vertreten sind Naturwissenschaften (Physik, Chemie), Medizin & Gesundheit, Technik & Informatik und Sprache & Literatur; 80 Artikel insgesamt. Angststörungen und Indogermanische Sprachen geprüft: Quellen erreichbar, Aussagen bestätigt; bei Angststörungen Verweis auf Zwangsstörung ergänzt, bei Indogermanische Sprachen der überholte Satz entfernt, es gebe noch keinen Artikel zu einer Einzelsprache, und der Verweis auf Latein ergänzt.
+- Lauf 16 (2026-12-29): 5 neue Artikel (Konfuzianismus, Oper, Stickstoffkreislauf, Determinismus, Posttraumatische Belastungsstörung). Vertreten sind Religionen & Weltanschauungen, Kunst & Musik, Erde & Umwelt, Philosophie und Psychologie; 85 Artikel insgesamt. Kausalität und Kohlenstoffkreislauf geprüft: Quellen erreichbar, Aussagen bestätigt; bei Kausalität Verweis auf Determinismus ergänzt, bei Kohlenstoffkreislauf Verweis auf Stickstoffkreislauf.
 
 ## Erledigt
 
@@ -70,15 +71,17 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 14: Grenzwert und Biodiversität geprüft, Quellen erreichbar, Aussagen bestätigt, Querverweise ergänzt
 - [x] Lauf 15: Naturwissenschaften (Relativitätstheorie, Chemische Bindung), Medizin & Gesundheit (Zwangsstörung), Technik & Informatik (Solarzelle) und Sprache & Literatur (Latein) ergänzt
 - [x] Lauf 15: Angststörungen und Indogermanische Sprachen geprüft, Quellen erreichbar, Aussagen bestätigt, Querverweise ergänzt
+- [x] Lauf 16: Religionen & Weltanschauungen (Konfuzianismus), Kunst & Musik (Oper), Erde & Umwelt (Stickstoffkreislauf), Philosophie (Determinismus) und Psychologie (Posttraumatische Belastungsstörung) ergänzt
+- [x] Lauf 16: Kausalität und Kohlenstoffkreislauf geprüft, Quellen erreichbar, Aussagen bestätigt, Querverweise ergänzt
 
 ## Offen
 
-- [ ] Artikelzahl ausbauen (aktuell 80 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
+- [ ] Artikelzahl ausbauen (aktuell 85 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
 - [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
 - [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
-- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ, Demokratie, Turing-Test, Zehn Gebote
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Demokratie, Kreuzzüge, Schizophrenie, Wasserversorgung, Evolution, Buchdruck, Relativitätstheorie, Solarzelle, Latein
+- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ, Demokratie, Turing-Test, Zehn Gebote, Konfuzianismus, Determinismus
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Demokratie, Kreuzzüge, Schizophrenie, Wasserversorgung, Evolution, Buchdruck, Relativitätstheorie, Solarzelle, Latein, Konfuzianismus, Oper, Stickstoffkreislauf, Determinismus
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
 - [ ] Bauhaus: dauerhaft erreichbare Quelle für die entfernten Details suchen (Direktorenvertrag, Zahl der Schließungen, Architekturlehre ab 1927, Direktorenfolge)
@@ -106,6 +109,11 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [ ] Zwangsstörung: NIMH und APA sind US-Quellen; Prävalenzzahlen, europäische Leitlinien und die DSM-Kriterien im Wortlaut fehlen
 - [ ] Solarzelle: Eine Quelle ohne aktuelle Wirkungsgrade, Kosten und Marktanteile; die Flächenrechnung für 2030 ist ein Szenario, keine Prognose
 - [ ] Latein: Eine Quelle; Aussprache und Akzent sind dort selbst als umstritten bezeichnet, Angaben zur heutigen Verbreitung fehlen
+- [ ] Konfuzianismus: Nur der Anfang des Britannica-Artikels gelesen; Mencius, Xunzi, Fünf Klassiker, Staatslehre und neuere Umgestaltung fehlen, der Begriff selbst ist als westliche Einordnung umstritten
+- [ ] Oper: Nur Einleitung, Vorbereitung und Frühgeschichte bis 1589 gelesen; weitere Geschichte, nationale Traditionen und Stimmfächer fehlen
+- [ ] Stickstoffkreislauf: Kurzer Britannica-Artikel ohne Mengen und Raten; menschliche Einträge außer Haber-Bosch und Umweltfolgen sind nicht dargestellt
+- [ ] Determinismus: SEP-Artikel nur bis zum Abschnitt über Naturgesetze gelesen; Erkenntnistheorie, Status in physikalischen Theorien, Zufall und freier Wille fehlen
+- [ ] Posttraumatische Belastungsstörung: WHO und NIMH sind globale bzw. US-amerikanische Quellen; europäische Leitlinien und diagnostische Kriterien im Wortlaut fehlen, die Behandlungszugangszahl gilt nur für Länder mit niedrigem und mittlerem Einkommen
 
 ## Nächste Schritte
 

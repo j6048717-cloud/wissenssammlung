@@ -5,9 +5,9 @@ bereich: philosophie
 unterbereich: metaphysik
 tags: [metaphysik, ursache, wirkung, intervention, wissenschaftstheorie]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-18
+zuletzt_geprueft: 2026-12-29
 kurzfassung: "Kausalität bezeichnet die Beziehung zwischen Ursache und Wirkung, etwa zwischen einer Dürre und einer Hungersnot. Die Metaphysik der Kausalität fragt, was solche Aussagen wahr macht und um welche Art von Beziehung es sich handelt. Antworten reichen von Regelmäßigkeiten über Counterfactuals bis zu Theorien, die Ursachen als Ansatzpunkte für Eingriffe deuten; welche Theorie trägt, ist offen."
-verwandt: [induktionsproblem]
+verwandt: [induktionsproblem, determinismus]
 quellen:
   - titel: "The Metaphysics of Causation"
     herausgeber: "Stanford Encyclopedia of Philosophy"
@@ -42,14 +42,17 @@ Die beiden Artikel sind Überblicksdarstellungen und empfehlen keine Theorie. We
 ## Verwandte Themen
 
 - [[induktionsproblem|Induktionsproblem]] – Hume entwickelte seine Frage nach der Grundlage von Kausalschlüssen als Frage nach Induktion
+- [[determinismus|Determinismus]] – Determinismus bezieht sich auf vorausgehende Bedingungen und Naturgesetze, nicht auf den Ursachenbegriff im engeren Sinn
 
 Eigene Artikel zu Counterfactuals und zu statistischer Kausalität sind noch nicht angelegt.
 
 ## Quellen
 
-1. Stanford Encyclopedia of Philosophy: J. Dmitri Gallow, The Metaphysics of Causation, 2022 – https://plato.stanford.edu/entries/causation-metaphysics/
-2. Stanford Encyclopedia of Philosophy: James Woodward, Causation and Manipulability, Erstveröffentlichung 2001, Überarbeitung 2023 – https://plato.stanford.edu/entries/causation-mani/
+1. Stanford Encyclopedia of Philosophy: J. Dmitri Gallow, The Metaphysics of Causation, 2022 – https://plato.stanford.edu/entries/causation-metaphysics/ (abgerufen am 29.12.2026)
+2. Stanford Encyclopedia of Philosophy: James Woodward, Causation and Manipulability, Erstveröffentlichung 2001, Überarbeitung 2023 – https://plato.stanford.edu/entries/causation-mani/ (abgerufen am 29.12.2026)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-18.
+Letzte Prüfung der Angaben: 2026-12-29.
+
+Am 29.12.2026 wurden beide SEP-Artikel erneut aufgerufen; die geprüften Aussagen zu Token- und Typ-Kausalität, zum Interventionsansatz und zu den Einwänden bestehen. Ergänzt wurde der Link zum Determinismus.

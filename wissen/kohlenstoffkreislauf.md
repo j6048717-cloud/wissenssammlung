@@ -5,9 +5,9 @@ bereich: erde-umwelt
 unterbereich: klima
 tags: [kohlenstoff, co2, ozean, klima, kreislauf]
 status: gesichert
-zuletzt_geprueft: 2026-12-25
+zuletzt_geprueft: 2026-12-29
 kurzfassung: "Der Kohlenstoffkreislauf beschreibt, wie Kohlenstoff zwischen Gesteinen, Ozean, Atmosphäre und Lebewesen wandert. Der größte Teil des Kohlenstoffs liegt in Gesteinen und Sedimenten, der Ozean enthält nach NOAA etwa fünfzigmal so viel Kohlenstoff wie die Atmosphäre. Verbrennung fossiler Brennstoffe, Landnutzung und die Herstellung von Zement bringen zusätzlichen Kohlenstoff in die Atmosphäre."
-verwandt: [klimawandel, photosynthese]
+verwandt: [klimawandel, photosynthese, stickstoffkreislauf]
 quellen:
   - titel: "Carbon cycle"
     herausgeber: "National Oceanic and Atmospheric Administration (NOAA)"
@@ -48,11 +48,14 @@ Die Seite ist eine einführende Übersicht der NOAA und nennt keine Mengen für 
 
 - [[klimawandel|Treibhauseffekt und Klimawandel]]
 - [[photosynthese|Photosynthese]]
+- [[stickstoffkreislauf|Stickstoffkreislauf]] – ein weiterer Stoffkreislauf mit mikrobiellen Umwandlungen und pflanzlicher Aufnahme
 
 ## Quellen
 
-1. National Oceanic and Atmospheric Administration: Carbon cycle. https://www.noaa.gov/education/resource-collections/climate/carbon-cycle (abgerufen am 25.12.2026)
+1. National Oceanic and Atmospheric Administration: Carbon cycle. https://www.noaa.gov/education/resource-collections/climate/carbon-cycle (abgerufen am 29.12.2026)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-25.
+Letzte Prüfung der Angaben: 2026-12-29.
+
+Am 29.12.2026 wurde die NOAA-Seite erneut aufgerufen; die Angaben zu Reservoiren, Ozean, fossilen Brennstoffen und Ozeanversauerung bestehen. Ergänzt wurde der Link zum Stickstoffkreislauf.
