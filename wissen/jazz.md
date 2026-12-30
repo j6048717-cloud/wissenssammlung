@@ -5,9 +5,9 @@ bereich: kunst-musik
 unterbereich: musik
 tags: [musik, jazz, improvisation, afroamerikanische musik, populäre musik]
 status: gesichert
-zuletzt_geprueft: 2026-12-20
+zuletzt_geprueft: 2026-12-30
 kurzfassung: "Jazz ist eine Musikform, die von Afroamerikanerinnen und Afroamerikanern in den USA entwickelt wurde und afrikanische Rhythmen mit europäischer Harmonik verbindet. Als typisch gelten Synkopen, polyphones Zusammenspiel, Improvisation und eigene Klangfarben. Eine allgemeingültige Definition gilt als schwierig, weil sich der Jazz in Stilen wie Swing, Bebop, Cool Jazz und Free Jazz stark verändert hat."
-verwandt: []
+verwandt: [oper]
 quellen:
   - titel: "Jazz"
     herausgeber: "Encyclopaedia Britannica"
@@ -37,7 +37,9 @@ Eine allgemeingültige Definition von Jazz gilt als schwierig; Britannica führt
 
 ## Verwandte Themen
 
-Eigene Artikel zu Blues, Swing und zur Geschichte der populären Musik sind noch nicht angelegt. Innerhalb von Kunst & Musik ist Jazz Nachbar der Musik, für die außer diesem Artikel noch kein Thema angelegt ist.
+- [[oper|Oper]] – eine weitere Gattung aus dem Bereich Musik, die szenisch aufgeführt wird
+
+Eigene Artikel zu Blues, Swing und zur Geschichte der populären Musik sind noch nicht angelegt.
 
 ## Quellen
 
@@ -46,4 +48,4 @@ Eigene Artikel zu Blues, Swing und zur Geschichte der populären Musik sind noch
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-20.
+Letzte Prüfung der Angaben: 2026-12-30.
