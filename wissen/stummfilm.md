@@ -5,9 +5,9 @@ bereich: kunst-musik
 unterbereich: film-medien
 tags: [film, kinogeschichte, stummfilm, tonfilm, medien]
 status: gesichert
-zuletzt_geprueft: 2026-12-22
+zuletzt_geprueft: 2026-12-31
 kurzfassung: Stummfilm bezeichnet Filme aus der Zeit vor dem Tonfilm, bei denen auf dem Filmmaterial selbst kein Ton aufgezeichnet war. Die Ära reicht von den mittleren 1890er-Jahren bis in die frühen 1930er-Jahre. Vorgeführt wurden diese Filme fast immer mit Musik, Erklärern oder Geräuschen und waren damit nur selten wirklich stumm.
-verwandt: [bauhaus]
+verwandt: [bauhaus, film-noir]
 quellen:
   - titel: "Silent film era"
     herausgeber: "Encyclopaedia Britannica"
@@ -40,6 +40,7 @@ Die Grenze zwischen Stumm- und Tonfilm ist fließend. Filme mit Musik- oder Ger�
 ## Verwandte Themen
 
 - [[bauhaus|Bauhaus]] – prägte im selben Zeitraum die Gestaltung in Deutschland, ohne dass beide Bereiche inhaltlich zusammenhingen
+- [[film-noir|Film noir]] – ein späterer Filmstil, dessen Beleuchtung im Artikel Film noir auf den expressionistischen Stummfilm zurückgeführt wird
 
 Ein eigener Artikel zum Tonfilm und zur Filmgeschichte der Weimarer Republik ist noch nicht angelegt.
 
@@ -50,4 +51,4 @@ Ein eigener Artikel zum Tonfilm und zur Filmgeschichte der Weimarer Republik ist
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-22.
+Letzte Prüfung der Angaben: 2026-12-31.

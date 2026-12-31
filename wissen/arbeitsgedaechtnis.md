@@ -5,9 +5,9 @@ bereich: psychologie
 unterbereich: kognition
 tags: [gedächtnis, kognition, baddeley, kurzzeitgedächtnis, aufmerksamkeit]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-17
+zuletzt_geprueft: 2026-12-31
 kurzfassung: "Das Arbeitsgedächtnis bezeichnet ein System, das Informationen für kurze Zeit bereithält und sie für eine Aufgabe bearbeitet. In einem verbreiteten Modell besteht es aus einer phonologischen Schleife für sprachliche Informationen, einem visuell-räumlichen Teilsystem und einer zentralen Exekutive, die beide koordiniert. Der Begriff ist eine Erweiterung des älteren Konzepts des Kurzzeitgedächtnisses; Details des Aufbaus werden in der Forschung unterschiedlich gefasst."
-verwandt: [kognitive-dissonanz]
+verwandt: [kognitive-dissonanz, aufmerksamkeit]
 quellen:
   - titel: "Arbeitsgedächtnis (Lexikon der Psychologie)"
     herausgeber: "Spektrum"
@@ -43,8 +43,9 @@ Der Begriff ist etabliert, das Modell ist es nicht in allen Teilen. Das hier wie
 ## Verwandte Themen
 
 - [[kognitive-dissonanz|Kognitive Dissonanz]] – ein anderer Ausschnitt psychologischer Forschung: Wie Menschen mit widersprüchlichen Überzeugungen umgehen
+- [[aufmerksamkeit|Aufmerksamkeit]] – ein verwandtes kognitives Konzept; im Artikel Aufmerksamkeit geht es um die begrenzte Auswahl bewusst wahrgenommener Informationen
 
-Eigene Artikel zu Aufmerksamkeit und Kurzzeitgedächtnis sind noch nicht angelegt.
+Ein eigener Artikel zum Kurzzeitgedächtnis ist noch nicht angelegt.
 
 ## Quellen
 
@@ -54,4 +55,4 @@ Eigene Artikel zu Aufmerksamkeit und Kurzzeitgedächtnis sind noch nicht angeleg
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-17.
+Letzte Prüfung der Angaben: 2026-12-31.
