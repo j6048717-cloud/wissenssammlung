@@ -5,9 +5,9 @@ bereich: sprache-literatur
 unterbereich: schreiben
 tags: [orthografie, amtliches-regelwerk, sprache, rat-fuer-deutsche-rechtschreibung]
 status: gesichert
-zuletzt_geprueft: 2026-12-20
+zuletzt_geprueft: 2027-01-01
 kurzfassung: "Die deutsche Rechtschreibung stützt sich auf das Amtliche Regelwerk, das der Rat für deutsche Rechtschreibung herausgibt. Es ist für Schule und öffentliche Verwaltung verbindlich und dient darüber hinaus als Leitlinie für Verlage, Redaktionen und Hochschulen. Das Regelwerk besteht aus einem Regelteil und einem Wörterverzeichnis und wird regelmäßig an den Sprachgebrauch angepasst."
-verwandt: []
+verwandt: [interpunktion]
 quellen:
   - titel: "Regeln und Wörterverzeichnis"
     herausgeber: "Rat für deutsche Rechtschreibung"
@@ -39,13 +39,15 @@ Welche Schreibung als korrekt gilt, hängt von der Fassung des Regelwerks ab: Ä
 
 ## Verwandte Themen
 
+- [[interpunktion|Interpunktion]] – ein verwandtes Thema schriftlicher Normen; das Amtliche Regelwerk enthält ein neu erarbeitetes Kapitel zur Zeichensetzung
+
 Ein Artikel zu Grammatik oder zu Sprachwandel fehlt noch. Der Artikel [[indogermanische-sprachen|Indogermanische Sprachen]] behandelt Sprachverwandtschaft, nicht Normierung.
 
 ## Quellen
 
-1. Rat für deutsche Rechtschreibung: "Regeln und Wörterverzeichnis", https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/ (abgerufen am 20.12.2026)
-2. Rat für deutsche Rechtschreibung: Startseite, https://www.rechtschreibrat.com/ (abgerufen am 20.12.2026)
+1. Rat für deutsche Rechtschreibung: "Regeln und Wörterverzeichnis", https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/ (abgerufen am 01.01.2027)
+2. Rat für deutsche Rechtschreibung: Startseite, https://www.rechtschreibrat.com/ (abgerufen am 01.01.2027)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-20.
+Letzte Prüfung der Angaben: 2027-01-01.

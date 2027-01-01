@@ -5,9 +5,9 @@ bereich: sprache-literatur
 unterbereich: sprachwissenschaft
 tags: [sprache, entwicklung, kindheit, linguistik]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-18
+zuletzt_geprueft: 2027-01-01
 kurzfassung: Erstspracherwerb ist der Erwerb der ersten Sprache in der Kindheit, weitgehend ohne systematischen Unterricht. Kinder durchlaufen dabei ähnliche Meilensteine vom Lallen über Ein- und Zweiwortsätze bis zu komplexeren Strukturen. Wie viel dabei angeboren ist und wie viel aus der Umwelt kommt, ist bis heute Gegenstand unterschiedlicher Erklärungsansätze.
-verwandt: [bindungstheorie]
+verwandt: [bindungstheorie, morphem]
 quellen:
   - titel: "Basiswissen: Erstspracherwerb"
     herausgeber: "Mercator-Institut für Sprachförderung und Deutsch als Zweitsprache, Universität zu Köln"
@@ -22,27 +22,26 @@ quellen:
 
 ## Erklärung
 
-Kinder erwerben ihre erste Sprache in einem bemerkenswerten Tempo und ohne erkennbaren Lehrplan. In den ersten Lebensmonaten werden Lautunterscheidungen eingeübt, das Lallen wird zunehmend sprachspezifisch. Um den ersten Geburtstag erscheinen erste Wörter, wenig später Einwortäußerungen, die für ganze Situationen stehen. Mit etwa zwei Jahren tauchen Kombinationen aus zwei Wörtern auf, danach wächst der Wortschatz schnell und die Grammatik wird schrittweise ausgebaut.
+Kinder erwerben ihre erste Sprache in einem bemerkenswerten Tempo und ohne erkennbaren Lehrplan. In den ersten Lebensmonaten werden Lautunterscheidungen eingeübt, das Lallen wird zunehmend sprachspezifisch. Um den ersten Geburtstag erscheinen erste Wörter, wenig später Einwortäußerungen, die für ganze Situationen stehen. Zwischen eineinhalb und zwei Jahren tauchen Kombinationen aus zwei Wörtern auf, danach wächst der Wortschatz schnell und die Grammatik wird schrittweise ausgebaut.
 
-Bemerkenswert ist, dass Kinder **Fehler machen, die sie nicht gehört haben** können – etwa Übergeneralisierungen wie "gegeht" statt "gegangen". Solche Muster gelten als Hinweis darauf, dass Kinder Regeln bilden und nicht nur nachsprechen.
+Die Mercator-Texte nennen als Beispiele für Übergeneralisierungen regelmäßiger Formen "geschreibt" und "Messers"; solche Formen treten bis ins Grundschulalter auf. Der socialnet-Artikel beschreibt den Erstspracherwerb als impliziten, nicht bewussten Lernprozess.
 
-### Erklärungsansätze
+### Faktoren und Erklärungen
 
-- **Nativistisch**: Es gibt angeborene sprachliche Grundlagen, die den Erwerb strukturieren. Starkes Argument sind ähnliche Erwerbsverläufe über verschiedene Sprachen hinweg.
-- **Konstruktivistisch / gebrauchsbasiert**: Sprachliche Strukturen entstehen aus Mustererkennung über viele Äußerungen. Gestützt wird das durch Befunde, dass Häufigkeiten in der Inputsprache eine Rolle spielen.
-- **Interaktionistisch**: Spracherwerb ist eingebettet in soziale Interaktion; Aufmerksamkeitslenkung und gemeinsames Handeln sind zentral.
+Die zitierten Mercator-Texte betonen, dass sowohl innere Faktoren wie die genetische Disposition als auch äußere Faktoren wie die sprachliche Interaktion für den Erstspracherwerb wichtig sind. In sogenannten Emergenzmodellen werden beide zusammengeführt. Wie stark die genetische Disposition den Erwerb beeinflusst, ist nach Darstellung der Quelle wissenschaftlich umstritten und nicht abschließend geklärt.
 
-Diese Ansätze schließen sich in aktuellen Theorien oft nicht vollständig aus; umstritten ist die Gewichtung.
+Das socialnet-Lexikon ergänzt, dass der Erwerb in natürlicher Interaktion mit primären Bezugspersonen geschieht und dass ohne sprachliche Umwelt kein Erwerb möglich wäre. Es beschreibt den Prozess als impliziten, nicht bewussten Lernprozess.
 
-### Was gut belegt ist und was nicht
+### Variabilität und Grenzen der Darstellung
 
-Gut belegt: Alle sich typisch entwickelnden Kinder erwerben eine Sprache, die Reihenfolge grober Meilensteine ist ähnlich, und die Menge und Qualität des sprachlichen Inputs hängt mit dem Wortschatz zusammen.
+Die Mercator-Texte beschreiben die Phasen als Richtwerte. Die zeitliche Variabilität sei sehr groß; Kinder könnten mehr oder weniger Zeit brauchen, Phasen überspringen oder still durchlaufen. Die Quellen behandeln keine harte kritische Phase und keine exakten Stichtage; sie halten nur fest, dass die genetische Disposition umstritten ist. Aussagen über die kausale Wirkung einzelner Faktoren, über Tierversuche oder über Computermodelle werden in den hier geprüften Texten nicht belegt und deshalb hier nicht behauptet.
 
-Weniger klar bzw. **umstritten**: ob es eine kritische Phase mit harter Grenze gibt (die Evidenz spricht für abnehmende Lernfähigkeit, nicht für einen exakten Stichtag), wie stark einzelne Faktoren kausal wirken, und inwiefern Tierversuche oder Computermodelle den menschlichen Erwerb abbilden. Auch populäre Zahlen wie "Kinder lernen Sprachen mühelos" unterschlagen den jahrelangen, intensiven Kontakt.
+Die Mercator-Seite und das PDF geben im Wesentlichen denselben Text wieder; der socialnet-Artikel ergänzt Definition und Interaktion. Weitere Forschungsliteratur wurde nicht geprüft.
 
 ## Verwandte Themen
 
 - [[bindungstheorie|Bindungstheorie]] – frühe Beziehungserfahrungen und Entwicklung
+- [[morphem|Morphem]] – ein Thema der Sprachwissenschaft; dort geht es um die kleinste grammatische Einheit der Sprache
 
 ## Quellen
 
@@ -52,4 +51,4 @@ Weniger klar bzw. **umstritten**: ob es eine kritische Phase mit harter Grenze g
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-18.
+Letzte Prüfung der Angaben: 2027-01-01.
