@@ -5,9 +5,9 @@ bereich: sprache-literatur
 unterbereich: literatur
 tags: [roman, literatur, erzählung, fiktion, gattung]
 status: teils umstritten
-zuletzt_geprueft: 2026-12-30
+zuletzt_geprueft: 2027-01-02
 kurzfassung: "Der Roman ist eine erfundene Prosaerzählung von beträchtlicher Länge und Komplexität, die sich erzählerisch mit menschlicher Erfahrung befasst. Meist verbindet er eine Folge von Ereignissen mit einer Gruppe von Figuren in einem bestimmten Milieu. Die Gattung ist schwer abzugrenzen; als erster Roman der Welt gilt vielen der japanische Genji, doch diese Zuordnung ist umstritten."
-verwandt: [metapher, stummfilm]
+verwandt: [metapher, stummfilm, short-story]
 quellen:
   - titel: "Novel"
     herausgeber: "Encyclopaedia Britannica"
@@ -18,7 +18,7 @@ quellen:
 
 Die Encyclopaedia Britannica definiert den Roman unter dem englischen Titel Novel als erfundene Prosaerzählung von beträchtlicher Länge und Komplexität, die sich auf imaginative Weise mit menschlicher Erfahrung befasst. In der Regel erzähle er eine zusammenhängende Folge von Ereignissen um eine Gruppe von Figuren in einem bestimmten Schauplatz.
 
-Der Artikel versteht Fiktion als Kunst und Handwerk: als das Herstellen von Darstellungen menschlichen Lebens mit Worten, die belehren oder unterhalten oder beides tun sollen. Der Roman sei damit keine feste Form, sondern ein weites Feld. Die Formen bildeten ein Kontinuum von der Anekdote bis zum längsten Roman. Für kürzere Formen nennt der Artikel die Novelle, die Novelette und den Roman-fleuve, den Flussroman.
+Der Artikel versteht Fiktion als Kunst und Handwerk: als das Herstellen von Darstellungen menschlichen Lebens mit Worten, die belehren oder unterhalten oder beides tun sollen. Der Roman sei damit keine feste Form, sondern ein weites Feld. Die Formen bildeten ein Kontinuum von der Anekdote bis zum längsten Roman. Für kürzere Formen nennt der Artikel die Novelle und, bei geringem inhaltlichem Gewicht, die Novelette. Ein sehr langer Roman könne dagegen zum Roman-fleuve werden, zum Flussroman.
 
 ### Herkunft des Begriffs
 
@@ -58,11 +58,12 @@ In dem gelesenen Teil stehen englischsprachige und westeuropäische Beispiele im
 
 - [[metapher|Metapher]] – ein sprachliches Gestaltungsmittel, das auch in erzählender Literatur vorkommt
 - [[stummfilm|Stummfilm]] – eine erzählende Kunstform, die Handlung ohne gesprochenen Dialog vermittelt
+- [[short-story|Short Story]] – eine kurze erzählende Prosaform, die hier nicht mit dem Roman verglichen wird
 
 ## Quellen
 
-1. Anthony Burgess: Novel. In: Encyclopaedia Britannica, zuletzt aktualisiert am 18. Dezember 2026. https://www.britannica.com/art/novel (abgerufen am 30.12.2026)
+1. Anthony Burgess: Novel. In: Encyclopaedia Britannica, zuletzt aktualisiert am 30. Dezember 2026. https://www.britannica.com/art/novel (abgerufen am 02.01.2027)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-30.
+Letzte Prüfung der Angaben: 2027-01-02. Bei der Prüfung wurde die Aussage zum Roman-fleuve korrigiert: Ein Roman-fleuve ist ein sehr langer, kein kurzer Roman. Die Quellenangabe wurde auf den Stand der Seite vom 30. Dezember 2026 gebracht.

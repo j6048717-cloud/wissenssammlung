@@ -5,9 +5,9 @@ bereich: medizin-gesundheit
 unterbereich: krankheiten
 tags: [herz, kreislauf, herzinfarkt, schlaganfall, risikofaktoren]
 status: gesichert
-zuletzt_geprueft: 2026-12-22
+zuletzt_geprueft: 2027-01-02
 kurzfassung: "Herz-Kreislauf-Erkrankungen sind Erkrankungen des Herzens und der Blutgefäße, darunter koronare Herzkrankheit, Schlaganfall und periphere arterielle Verschlusskrankheit. Nach WHO-Angaben starben 2022 weltweit schätzungsweise 19,8 Millionen Menschen daran, etwa 32 Prozent aller Todesfälle. Viele Risikofaktoren gelten als beeinflussbar, etwa Rauchen, ungesunde Ernährung, Bewegungsmangel und Luftverschmutzung."
-verwandt: [diabetes-mellitus]
+verwandt: [diabetes-mellitus, blutkreislauf]
 quellen:
   - titel: "Cardiovascular diseases (CVDs)"
     herausgeber: "Weltgesundheitsorganisation (WHO)"
@@ -52,12 +52,13 @@ Der Artikel enthält keine Angaben zu Diagnoseverfahren, Medikamenten oder Über
 ## Verwandte Themen
 
 - [[diabetes-mellitus|Diabetes mellitus]]: Die WHO nennt Diabetes als Risikofaktor und als mitzubehandelnde Grunderkrankung.
+- [[blutkreislauf|Blutkreislauf]] – Grundlagen zu Herz und Blutgefäßen, die hier nicht dargestellt werden
 
 ## Quellen
 
-1. Weltgesundheitsorganisation: "Cardiovascular diseases (CVDs)", https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds) (abgerufen am 22.12.2026)
-2. Centers for Disease Control and Prevention: "About Heart Disease", https://www.cdc.gov/heart-disease/about/index.html (abgerufen am 22.12.2026)
+1. Weltgesundheitsorganisation: "Cardiovascular diseases (CVDs)", https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds) (abgerufen am 02.01.2027)
+2. Centers for Disease Control and Prevention: "About Heart Disease", https://www.cdc.gov/heart-disease/about/index.html (abgerufen am 02.01.2027)
 
 ## Stand
 
-Letzte Prüfung der Angaben: 2026-12-22.
+Letzte Prüfung der Angaben: 2027-01-02. Beide Quellen waren erreichbar; die geprüften Angaben zu Häufigkeit, Risikofaktoren und Symptomen stimmen mit den abgerufenen Seiten überein. Ergänzt wurde der Verweis auf den Blutkreislauf.

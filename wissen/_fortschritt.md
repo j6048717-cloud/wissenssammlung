@@ -3,7 +3,7 @@ titel: Fortschritt
 slug: _fortschritt
 bereich: _meta
 status: laufend
-zuletzt_geprueft: 2027-01-01
+zuletzt_geprueft: 2027-01-02
 ---
 
 # Fortschritt
@@ -31,6 +31,7 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - Lauf 17 (2026-12-30): 5 neue Artikel (Berliner Mauer, Ritual, Roman, Fahrrad, Stoffwechsel). Vertreten sind Geschichte, Religionen & Weltanschauungen, Sprache & Literatur, Technik & Informatik und Medizin & Gesundheit; 90 Artikel insgesamt. Buddhismus und Jazz geprüft: Quellen erreichbar, die geprüften Aussagen bestätigt; bei Buddhismus Verweis auf Ritual ergänzt, bei Jazz Verweis auf Oper ergänzt und den überholten Satz entfernt, es gebe außer Jazz kein Musikthema (Grund: Oper existiert seit Lauf 16). Der erwogene Artikel Zellteilung wurde nicht angelegt, weil die Britannica-Seite nur ein Verweis auf Mitose und Meiose war; stattdessen Stoffwechsel mit eigener Quelle.
 - Lauf 18 (2026-12-31): 5 neue Artikel (Film noir, Goldener Schnitt, Wahrheit, Aufmerksamkeit, Bürokratie). Vertreten sind Kunst & Musik, Mathematik, Philosophie, Psychologie sowie Gesellschaft, Politik & Wirtschaft; 95 Artikel insgesamt. Stummfilm und Arbeitsgedächtnis geprüft: Quellen erreichbar, die geprüften Aussagen bestätigt; bei Stummfilm Verweis auf Film noir ergänzt, bei Arbeitsgedächtnis Verweis auf Aufmerksamkeit ergänzt und den überholten Satz entfernt, es gebe noch keinen Artikel zu Aufmerksamkeit (Grund: Aufmerksamkeit existiert seit diesem Lauf). Die erwogenen Themen Soziale Schichtung und Syntax wurden verworfen, weil die Britannica-Seiten in diesem Lauf nicht abrufbar waren; stattdessen Bürokratie mit eigener Quelle.
 - Lauf 19 (2027-01-01): 5 neue Artikel (Euklidischer Algorithmus, Morphem, Interpunktion, Objektpermanenz, Dokumentarfilm). Vertreten sind Mathematik (Zahlentheorie), Sprache & Literatur (Sprachwissenschaft, Schreiben), Psychologie (Entwicklung) und Kunst & Musik (Film & Medien); 100 Artikel insgesamt. Erstspracherwerb und Rechtschreibung geprüft: Quellen erreichbar. Bei Erstspracherwerb nicht durch die zitierten Mercator- und socialnet-Texte gedeckte Verallgemeinerungen zu Erklärungsansätzen und kritischer Phase ersetzt, das Beispiel "gegeht" durch die in der Quelle genannten Formen "geschreibt" und "Messers" ersetzt und Verweis auf Morphem ergänzt. Bei Rechtschreibung Aussagen bestätigt und Verweis auf Interpunktion ergänzt. Die Lauf-17-Liste in dieser Datei wurde korrigiert, weil im vorigen Lauf versehentlich die fünf Artikel von Lauf 18 angehängt worden waren.
+- Lauf 20 (2027-01-02): 5 neue Artikel (Blutkreislauf, Barock, Bruttoinlandsprodukt, Tugendethik, Short Story). Vertreten sind Medizin & Gesundheit (Medizin-Grundlagen), Kunst & Musik (Bildende Kunst), Gesellschaft, Politik & Wirtschaft (Mikro/Makro), Philosophie (Ethik) und Sprache & Literatur (Literatur); 105 Artikel insgesamt. Alle 48 Unterbereiche hatten zu Beginn des Laufs bereits zwei Artikel; der Lauf setzt deshalb auf Vertiefung statt auf leere Bereiche. Roman und Herz-Kreislauf-Erkrankungen geprüft: Beim Roman die falsche Einordnung des Roman-fleuve als kurze Form korrigiert (Grund: Britannica beschreibt ihn als sehr langen Roman), die Quellenangabe auf den Stand 30. Dezember 2026 gebracht und den Verweis auf Short Story ergänzt. Bei Herz-Kreislauf-Erkrankungen WHO- und CDC-Angaben zu Häufigkeit, Risikofaktoren und Symptomen bestätigt und den Verweis auf Blutkreislauf ergänzt; keine inhaltlichen Änderungen an den Angaben. Die im Tagesauftrag genannten "aktuell leeren" Bereiche Medizin & Gesundheit, Kunst & Musik und Religionen & Weltanschauungen waren nicht leer; maßgeblich waren _index.json und _fortschritt.md.
 
 ## Erledigt
 
@@ -83,15 +84,17 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [x] Lauf 19: Mathematik (Euklidischer Algorithmus), Sprache & Literatur (Morphem, Interpunktion), Psychologie (Objektpermanenz) und Kunst & Musik (Dokumentarfilm) ergänzt
 - [x] Lauf 19: Erstspracherwerb und Rechtschreibung geprüft; bei Erstspracherwerb nicht belegte Verallgemeinerungen ersetzt und das Beispiel korrigiert, bei Rechtschreibung Verweis ergänzt
 - [x] Lauf 19: Lauf-17-Artikelaufzählung in _fortschritt.md auf die fünf damaligen Artikel korrigiert (Grund: im Lauf 18 waren versehentlich die neuen Titel angehängt worden)
+- [x] Lauf 20: Medizin & Gesundheit (Blutkreislauf), Kunst & Musik (Barock), Gesellschaft, Politik & Wirtschaft (Bruttoinlandsprodukt), Philosophie (Tugendethik) und Sprache & Literatur (Short Story) ergänzt
+- [x] Lauf 20: Roman und Herz-Kreislauf-Erkrankungen geprüft; beim Roman den Roman-fleuve korrekt als sehr langen Roman eingeordnet und den Quellenstand aktualisiert, bei Herz-Kreislauf-Erkrankungen die Angaben bestätigt; bei beiden fehlende Gegenverweise ergänzt
 
 ## Offen
 
-- [ ] Artikelzahl ausbauen (aktuell 100 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne wie Krankheiten und Bildende Kunst haben drei Artikel)
-- [ ] Zweite Artikel pro Unterbereich anlegen, besonders in Bereichen mit bisher nur einem Artikel
+- [ ] Artikelzahl ausbauen (aktuell 105 Artikel bei 48 Unterbereichen; alle Unterbereiche sind belegt, einzelne haben drei oder mehr Artikel)
+- [ ] Weitere Artikel pro Unterbereich anlegen, besonders in Unterbereichen mit bisher zwei Artikeln; die genaue Verteilung vor dem nächsten Lauf aus _index.json prüfen
 - [ ] Lovable-Fassung der Website (der Lovable-Connector hat im ersten Lauf kein Projekt angelegt; die Website läuft stattdessen auf der Perplexity-Hosting-Fläche und liest dieselben Dateien)
-- [ ] Bereiche mit nur einem Artikel pro Unterbereich vertiefen: Medizin & Gesundheit, Kunst & Musik, Psychologie, Geschichte, Naturwissenschaften, Mathematik, Sprache & Literatur, Technik & Informatik, Philosophie
-- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ, Demokratie, Turing-Test, Zehn Gebote, Konfuzianismus, Determinismus, Film noir, Goldener Schnitt, Wahrheit, Bürokratie, Erstspracherwerb, Objektpermanenz, Dokumentarfilm
-- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Demokratie, Kreuzzüge, Schizophrenie, Wasserversorgung, Evolution, Buchdruck, Relativitätstheorie, Solarzelle, Latein, Konfuzianismus, Oper, Stickstoffkreislauf, Determinismus, Berliner Mauer, Ritual, Roman, Fahrrad, Stoffwechsel, Film noir, Goldener Schnitt, Wahrheit, Aufmerksamkeit, Bürokratie, Euklidischer Algorithmus, Morphem, Interpunktion, Objektpermanenz, Dokumentarfilm
+- [ ] Unterbereiche mit bisher zwei Artikeln vertiefen; Schwerpunkte nach der aktuellen Verteilung in _index.json wählen
+- [ ] Artikel mit Status "teils umstritten" an Fachliteratur nachprüfen: Arbeitsgedächtnis, Hanse, Reformation, Induktionsproblem, Kausalität, Gerechtigkeit, Monotheismus, Säkularisierung, Kategorischer Imperativ, Demokratie, Turing-Test, Zehn Gebote, Konfuzianismus, Determinismus, Film noir, Goldener Schnitt, Wahrheit, Bürokratie, Erstspracherwerb, Objektpermanenz, Dokumentarfilm, Barock, Bruttoinlandsprodukt, Tugendethik
+- [ ] Artikel mit nur einer Quelle ergänzen: Induktionsproblem, Urknall, Grenzwert, Gerechtigkeit, Verkehrssicherheit, Impressionismus, Schwarzes Loch, Vulkan, Impfquote, Gotische Architektur, Demenz, Atheismus, Menschenrechte, Wahrscheinlichkeit, Demokratie, Kreuzzüge, Schizophrenie, Wasserversorgung, Evolution, Buchdruck, Relativitätstheorie, Solarzelle, Latein, Konfuzianismus, Oper, Stickstoffkreislauf, Determinismus, Berliner Mauer, Ritual, Roman, Fahrrad, Stoffwechsel, Film noir, Goldener Schnitt, Wahrheit, Aufmerksamkeit, Bürokratie, Euklidischer Algorithmus, Morphem, Interpunktion, Objektpermanenz, Dokumentarfilm, Blutkreislauf, Barock, Bruttoinlandsprodukt, Tugendethik, Short Story
 - [ ] Britannica-Artikel "checks and balances" vollständig lesen (beim Abruf war nur die Zusammenfassung verfügbar), dann Abschnitt in "Gewaltenteilung" ausbauen
 - [ ] Britannica-Seiten zu Metapher und Halbleiter lieferten nur Kurzfassungen; dort bei Gelegenheit Fachquellen mit Volltext ergänzen
 - [ ] Bauhaus: dauerhaft erreichbare Quelle für die entfernten Details suchen (Direktorenvertrag, Zahl der Schließungen, Architekturlehre ab 1927, Direktorenfolge)
@@ -139,10 +142,15 @@ Diese Datei wird zu Beginn jedes Laufs gelesen und am Ende aktualisiert.
 - [ ] Interpunktion: Britannica-Überblick vor allem zu Griechisch, Latein und Englisch; die Abschnitte zur deutschen, französischen, spanischen, russischen sowie zu asiatischen und afrikanischen Interpunktion wurden nicht geprüft, deutsche Regelwerke fehlen, nur eine Quelle
 - [ ] Objektpermanenz: Nur ein Britannica-Überblick; Piagets Stufenmodell und spätere Kritik werden zusammengefasst, Primärstudien, Messverfahren und klinische Folgerungen fehlen
 - [ ] Dokumentarfilm: Nur ein Britannica-Überblick; gelesen bis zu den 1950er-Jahren und dem Fernsehen, spätere Formen, Ethik, Wahrheitsanspruch und Rezeptionsforschung fehlen, nur eine Quelle
+- [ ] Blutkreislauf: Nur ein Britannica-Überblick; gelesen bis zum Anfang des Abschnitts über den Herzbeutel. Herzschlag, Erregungsleitung, Blutdruck, die genaueren Wege von Lungen- und Körperkreislauf sowie Untersuchungsverfahren fehlen, nur eine Quelle
+- [ ] Barock: Nur ein Britannica-Überblick; gelesen wurden Einleitung, Begriffsherkunft und die drei kulturellen Tendenzen. Architektur, Malerei, Skulptur, einzelne Künstler, Regionen und Rokoko fehlen, nur eine Quelle
+- [ ] Bruttoinlandsprodukt: Nur ein kurzer Britannica-Money-Überblick; Preisbereinigung, Kaufkraftunterschiede, Schattenwirtschaft, unbezahlte Arbeit, Verteilung, Umweltfolgen und internationale Vergleichsgrenzen fehlen, nur eine Quelle
+- [ ] Tugendethik: SEP-Artikel nur bis zum Beginn des Abschnitts über Formen der Tugendethik gelesen; einzelne Formen, Einwände, Antworten und Forschungsrichtungen fehlen, nur eine Quelle
+- [ ] Short Story: Nur ein Britannica-Überblick; gelesen wurden Einleitung und Gattungsanalyse bis zur Unterscheidung von Tale und Sketch. Geschichte, 19. und 20. Jahrhundert, Autoren und nationale Traditionen fehlen. Der deutsche Begriff Kurzgeschichte wurde nicht geprüft, nur eine Quelle
 
 ## Nächste Schritte
 
-1. Pro Lauf 5 neue Artikel anlegen, jetzt vor allem als zweite Artikel pro Unterbereich und zur Vertiefung bestehender Themen; danach Lücken bei Quellen und Querverweisen schließen.
+1. Pro Lauf 5 neue Artikel anlegen, vor allem zur Vertiefung bestehender Themen und in Unterbereichen mit wenigen Artikeln; danach Lücken bei Quellen und Querverweisen schließen.
 2. Nach jedem Lauf `python3 werkzeuge/index_bauen.py` ausführen, damit `_index.json` (Suche) aktuell ist, dann committen und pushen.
 3. Diese Datei fortschreiben: erledigte Punkte abhaken, offene Punkte ergänzen.
 
